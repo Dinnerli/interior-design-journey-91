@@ -10,6 +10,8 @@ export interface Project {
   year: string;
   description: string;
   client?: string;
+  /** Leave the project out of the Our Projects list (its page and images are kept). */
+  hidden?: boolean;
 }
 
 export type ProjectsDataType = {
@@ -64,6 +66,7 @@ const projectsData: ProjectsDataType = {
     description: 'A complete residential transformation designed with earthy palettes, modern lighting, and natural textures. This renovation created a cozy yet contemporary environment, ideal for urban living with a focus on open spaces and serene finishes.'
   },
   'united-nations-conference-hall': {
+    hidden: true,
     title: 'Wellness Salon Interior',
     location: 'Colombo, Sri Lanka',
     image: '/lovable-uploads/593313ba-c2a0-49bd-8f4c-4767942a8756.png',

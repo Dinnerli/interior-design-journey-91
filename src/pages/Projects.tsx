@@ -6,8 +6,9 @@ import Footer from '@/components/Footer';
 import ProjectCard from '@/components/ProjectCard';
 import projectsData from '@/data/projectsData';
 
-// Convert the projectsData object to an array and limit to 6 projects
+// Convert the projectsData object to an array, skip hidden projects and limit to 6 projects
 const projects = Object.entries(projectsData)
+  .filter(([, project]) => !project.hidden)
   .map(([id, project]) => ({
     id,
     title: project.title,
