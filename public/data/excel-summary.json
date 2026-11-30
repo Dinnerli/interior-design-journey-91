@@ -1,11 +1,20 @@
 {
-  "builtAt": "2026-11-24T13:49:57.850Z",
+  "builtAt": "2026-11-30T10:51:55.153Z",
   "step1": {
     "file": "/data/step01_all_posts.xlsx",
-    "totalRows": 8669,
+    "totalRows": 9273,
     "globalRows": 5000,
-    "leadRows": 10,
+    "leadRows": 11,
     "runs": [
+      {
+        "date": "2026-11-30",
+        "facebook": 404,
+        "x": 0,
+        "reddit": 0,
+        "bluesky": 200,
+        "total": 604,
+        "leads": 1
+      },
       {
         "date": "2026-11-23",
         "facebook": 354,
@@ -64,11 +73,21 @@
   },
   "step2": {
     "file": "/data/step02_service_requests.xlsx",
-    "rows": 10,
-    "withContact": 2,
+    "rows": 11,
+    "withContact": 3,
     "top": [
       {
         "rank": 1,
+        "hasContact": true,
+        "service": "construction, roof/ceiling, aluminium/steel work, ඉදිකිරීම් (construction)",
+        "source": "Facebook group",
+        "postedIn": "Sri Lankan Interior Design",
+        "timestamp": "2026-11-30T06:29:37.000Z",
+        "text": "🏗️ STEEL BUILDINGS & STRUCTURES – KIW ENGINEERING Strong Structures. Modern Designs. Lasting Value. 💪 ඔබගේ business එකට, factory එකට, warehouse එකට හෝ home...",
+        "postUrl": "https://www.facebook.com/groups/654663095107350/posts/2278319539408356/"
+      },
+      {
+        "rank": 2,
         "hasContact": true,
         "service": "carpenter",
         "source": "Facebook group",
@@ -78,7 +97,7 @@
         "postUrl": "https://www.facebook.com/groups/175162353823750/posts/1876685553671413/"
       },
       {
-        "rank": 2,
+        "rank": 3,
         "hasContact": true,
         "service": "පේන්ටර් (painter)",
         "source": "Facebook group",
@@ -88,7 +107,7 @@
         "postUrl": "https://www.facebook.com/groups/175162353823750/posts/1873308394009129/"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "hasContact": false,
         "service": "architect, landscaping",
         "source": "Facebook group",
@@ -98,7 +117,7 @@
         "postUrl": "https://www.facebook.com/groups/111390542318487/posts/26994260523604791/"
       },
       {
-        "rank": 4,
+        "rank": 5,
         "hasContact": false,
         "service": "contractor/builder, construction",
         "source": "Facebook group",
@@ -106,16 +125,6 @@
         "timestamp": "2026-11-13T01:40:00.000Z",
         "text": "Hi everyone, Hi everyone, I’m looking for a reliable and experienced house construction contractor or construction team in the Colombo area. My requirements:...",
         "postUrl": "https://www.facebook.com/groups/111390542318487/posts/26976238915406952/"
-      },
-      {
-        "rank": 5,
-        "hasContact": false,
-        "service": "architect",
-        "source": "Facebook group",
-        "postedIn": "Architects in Sri Lanka",
-        "timestamp": "2026-11-23T04:20:06.000Z",
-        "text": "Hello looking for a architect for a gym interior design for a very budget price Comment below 👇",
-        "postUrl": "https://www.facebook.com/groups/111390542318487/posts/27104397092591133/"
       }
     ]
   }

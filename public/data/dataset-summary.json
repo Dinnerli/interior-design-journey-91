@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-23T10:04:23.038Z",
+  "builtAt": "2026-11-30T10:51:53.290Z",
   "columns": [
     "source",
     "dataset",
@@ -20,12 +20,12 @@
     "post_url",
     "collected_at"
   ],
-  "totalRows": 8669,
+  "totalRows": 9273,
   "globalRows": 5000,
-  "facebookGroupRows": 1935,
+  "facebookGroupRows": 2339,
   "xRows": 0,
   "redditRows": 200,
-  "blueskyRows": 1534,
+  "blueskyRows": 1734,
   "datasets": [
     {
       "id": "haoxianc/kalashnikov1405_facebook-text-classification",
@@ -38,13 +38,13 @@
       "label": "EPFS Community for Free",
       "category": "epfs",
       "enabled": true,
-      "rows": 119
+      "rows": 182
     },
     {
       "label": "EPFS Community Sri Lanka - 100% Free - Public Group",
       "category": "epfs",
       "enabled": true,
-      "rows": 608
+      "rows": 691
     },
     {
       "label": "EPFS Community Sri Lanka (private group - cannot be collected)",
@@ -56,19 +56,19 @@
       "label": "Interior Design Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 352
+      "rows": 439
     },
     {
       "label": "Architects in Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 329
+      "rows": 412
     },
     {
       "label": "Sri Lankan Interior Design",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 527
+      "rows": 615
     }
   ],
   "xProfiles": [],
@@ -91,20 +91,30 @@
       "label": "\"Sri Lanka\"",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 997
+      "rows": 1097
     },
     {
       "label": "\"interior design\"",
       "category": "interior-design",
       "enabled": true,
-      "rows": 537
+      "rows": 637
     }
   ],
   "preview": [
     {
       "source": "facebook-group",
-      "timestamp": "2026-11-23T09:42:22.000Z",
-      "text": "Wheat Plants  පැල සැපයීමට හැක . Call :- 075 637 6177\nWheat Plants  පැල සැපයීමට හැක . Call :- 075 637 6177",
+      "timestamp": "2026-11-30T10:36:21.000Z",
+      "text": "තවත් උද්‍යානයක් superplants  වෙතින් ලස්සන වෙන්නයි යන්නේ....🙂🙂\n\nඉතින් ඔයාගේ උද්‍යානයත් ලස්සනට පිලිවලට සුන්දරව හදාගන්න කැමතිනම් කතාකරන්න අපිට.\n\n අපි superpla...",
+      "category": "",
+      "sentiment": "",
+      "language": "",
+      "likes": "0",
+      "group_name": "Sri Lankan Interior Design"
+    },
+    {
+      "source": "facebook-group",
+      "timestamp": "2026-11-30T10:35:38.000Z",
+      "text": "තවත් උද්‍යානයක් superplants  වෙතින් ලස්සන වෙන්නයි යන්නේ....🙂🙂\n\nඉතින් ඔයාගේ උද්‍යානයත් ලස්සනට පිලිවලට සුන්දරව හදාගන්න කැමතිනම් කතාකරන්න අපිට.\n\n අපි superpla...",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -113,23 +123,13 @@
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-11-23T09:41:54.000Z",
-      "text": "WhatsApp 076 5492625 \nSailing ship wooden",
+      "timestamp": "2026-11-30T10:33:29.000Z",
+      "text": "🚗 **ඔබගේ පාවිච්චි කළ වාහනය ඉක්මනින් විකුණා ගැනීමට අවශ්‍යද?**\n\nඑසේ නම් අදම **IMEX LINK (PVT) LTD** සමඟ එක්වන්න!\n\nඔබ සතු Used Vehicle එක සාධාරණ මිලකට ඉක්මනින්...",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "Interior Design Sri Lanka"
-    },
-    {
-      "source": "facebook-group",
-      "timestamp": "2026-11-23T09:38:17.000Z",
-      "text": "Palm Grass ( බිංපොල් )පැල අවශ්‍ය තරම් සැපයිය හැක . Call :- 075 637 6177.\nPalm Grass ( බිංපොල් )පැල අවශ්‍ය තරම් සැපයිය හැක . Call :- 075 637 6177.",
-      "category": "",
-      "sentiment": "",
-      "language": "",
-      "likes": "0",
-      "group_name": "Interior Design Sri Lanka"
+      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
     },
     {
       "source": "reddit",
@@ -163,8 +163,8 @@
     },
     {
       "source": "bluesky",
-      "timestamp": "2026-11-23T14:44:15Z",
-      "text": "🔴Live: Sri Lanka vs Bangladesh | 10th Match | Live Cricket Score & Commentary\n\n#Cricket #LatestVideos",
+      "timestamp": "2026-11-30T15:01:02Z",
+      "text": "Pakistan A vs Sri Lanka A Full Highlights | GRAND FINAL | ACC Men's Asia Cup Rising Stars 2026\n\n#Cricket #LatestVideos #Sports",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -173,21 +173,21 @@
     },
     {
       "source": "bluesky",
-      "timestamp": "2026-11-23T09:45:01+00:00",
-      "text": "España, el tercer país del mundo que más sufrió fenómenos extremos en el último año ver.tw/o95na5",
+      "timestamp": "2026-11-30T13:59:07Z",
+      "text": "Live: Pakistan A Vs Sri Lanka A, FINAL, Asia Cup | Live Match Today Score Commentary | CricTalks\n\n#CricketHighlights #LatestVideos",
       "category": "",
       "sentiment": "",
-      "language": "es",
+      "language": "",
       "likes": "0",
       "group_name": "search: \"Sri Lanka\""
     },
     {
       "source": "bluesky",
-      "timestamp": "2026-11-23T09:18:18.000Z",
-      "text": "Retiros de invierno 2026-2027: el placer de dedicarte tiempo www.traveler.es/galerias/mej…",
+      "timestamp": "2026-11-30T10:13:37.335Z",
+      "text": "Mais la quasi totalité des cadres du RN sont des immigrés italiens de la seconde génération. La Cheffe du AfD est lesbienne, en couple avec une femme, origin...",
       "category": "",
       "sentiment": "",
-      "language": "es",
+      "language": "fr",
       "likes": "0",
       "group_name": "search: \"Sri Lanka\""
     },
