@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T16:15:25.888Z",
+  "builtAt": "2026-12-05T16:33:30.802Z",
   "columns": [
     "source",
     "dataset",
@@ -24,9 +24,9 @@
     "author_url",
     "region"
   ],
-  "totalRows": 9278,
+  "totalRows": 9696,
   "globalRows": 5000,
-  "facebookGroupRows": 2339,
+  "facebookGroupRows": 2757,
   "xRows": 0,
   "redditRows": 200,
   "linkedinRows": 5,
@@ -44,13 +44,13 @@
       "label": "EPFS Community for Free",
       "category": "epfs",
       "enabled": true,
-      "rows": 182
+      "rows": 240
     },
     {
       "label": "EPFS Community Sri Lanka - 100% Free - Public Group",
       "category": "epfs",
       "enabled": true,
-      "rows": 691
+      "rows": 780
     },
     {
       "label": "EPFS Community Sri Lanka (private group - cannot be collected)",
@@ -62,19 +62,19 @@
       "label": "Interior Design Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 439
+      "rows": 531
     },
     {
       "label": "Architects in Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 412
+      "rows": 497
     },
     {
       "label": "Sri Lankan Interior Design",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 615
+      "rows": 709
     }
   ],
   "xProfiles": [],
@@ -157,8 +157,18 @@
   "preview": [
     {
       "source": "facebook-group",
-      "timestamp": "2026-11-30T10:36:21.000Z",
-      "text": "තවත් උද්‍යානයක් superplants  වෙතින් ලස්සන වෙන්නයි යන්නේ....🙂🙂\r\n\r\nඉතින් ඔයාගේ උද්‍යානයත් ලස්සනට පිලිවලට සුන්දරව හදාගන්න කැමතිනම් කතාකරන්න අපිට.\r\n\r\n අපි supe...",
+      "timestamp": "2026-12-05T16:01:51.000Z",
+      "text": "House for rent in dehiwala \nAttidiya\nHalf month agent  fee applied\nDm for more details",
+      "category": "",
+      "sentiment": "",
+      "language": "",
+      "likes": "0",
+      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
+    },
+    {
+      "source": "facebook-group",
+      "timestamp": "2026-12-05T15:59:44.000Z",
+      "text": "Available Now — Islamic Calligraphy Frames 🎊\n.\n— Aslith’z Gallery —\n📨 0779678653",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -167,8 +177,8 @@
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-11-30T10:35:38.000Z",
-      "text": "තවත් උද්‍යානයක් superplants  වෙතින් ලස්සන වෙන්නයි යන්නේ....🙂🙂\r\n\r\nඉතින් ඔයාගේ උද්‍යානයත් ලස්සනට පිලිවලට සුන්දරව හදාගන්න කැමතිනම් කතාකරන්න අපිට.\r\n\r\n අපි supe...",
+      "timestamp": "2026-12-05T15:59:07.000Z",
+      "text": "Available Now — Islamic Calligraphy Frames 🎊\n.\n— Aslith’z Gallery —\n📨 0779678653",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -176,19 +186,9 @@
       "group_name": "Interior Design Sri Lanka"
     },
     {
-      "source": "facebook-group",
-      "timestamp": "2026-11-30T10:33:29.000Z",
-      "text": "🚗 **ඔබගේ පාවිච්චි කළ වාහනය ඉක්මනින් විකුණා ගැනීමට අවශ්‍යද?**\r\n\r\nඑසේ නම් අදම **IMEX LINK (PVT) LTD** සමඟ එක්වන්න!\r\n\r\nඔබ සතු Used Vehicle එක සාධාරණ මිලකට ඉක්ම...",
-      "category": "",
-      "sentiment": "",
-      "language": "",
-      "likes": "0",
-      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
-    },
-    {
       "source": "reddit",
       "timestamp": "2026-11-16T07:41:05Z",
-      "text": "What do you think will happen to vehicle prices in Sri Lanka next year?\r\n\r\nNow that the budget has been announced, what do you think will happen to vehicle p...",
+      "text": "What do you think will happen to vehicle prices in Sri Lanka next year?\n\nNow that the budget has been announced, what do you think will happen to vehicle pri...",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -208,7 +208,7 @@
     {
       "source": "reddit",
       "timestamp": "2026-11-16T05:20:39Z",
-      "text": "How to become a Lecturer at a Sri Lankan government university?\r\n\r\nHi all! I would love some advice from anyone in Sri Lankan academia on how to get on the l...",
+      "text": "How to become a Lecturer at a Sri Lankan government university?\n\nHi all! I would love some advice from anyone in Sri Lankan academia on how to get on the lec...",
       "category": "",
       "sentiment": "",
       "language": "",

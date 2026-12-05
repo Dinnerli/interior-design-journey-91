@@ -1,20 +1,20 @@
 {
-  "builtAt": "2026-12-05T16:15:55.980Z",
+  "builtAt": "2026-12-05T16:33:32.917Z",
   "step1": {
     "file": "/data/step01_all_posts.xlsx",
-    "totalRows": 9278,
+    "totalRows": 9696,
     "globalRows": 5000,
-    "leadRows": 20,
+    "leadRows": 21,
     "runs": [
       {
         "date": "2026-12-05",
-        "facebook": 0,
+        "facebook": 418,
         "x": 0,
         "reddit": 0,
         "linkedin": 5,
         "bluesky": 0,
-        "total": 5,
-        "leads": 5
+        "total": 423,
+        "leads": 6
       },
       {
         "date": "2026-11-30",
@@ -90,11 +90,11 @@
   },
   "step2": {
     "file": "/data/step02_service_requests.xlsx",
-    "rows": 18,
+    "rows": 19,
     "labelledCsv": {
       "file": "/data/step02_service_posts_labelled.csv",
-      "rows": 699,
-      "leads": 20
+      "rows": 795,
+      "leads": 21
     },
     "withContact": 3,
     "top": [
@@ -131,22 +131,22 @@
       {
         "rank": 4,
         "hasContact": false,
+        "service": "architect, interior designer, 3D visualisation, drafting/CAD",
+        "source": "Facebook group",
+        "postedIn": "Architects in Sri Lanka",
+        "timestamp": "2026-12-04T06:00:41.000Z",
+        "text": "Have a project in mind? Send us a message and let's discuss your requirements. Every design begins with an idea. Turning that idea into a clear architectural...",
+        "postUrl": "https://www.facebook.com/groups/111390542318487/posts/27221925540838287/"
+      },
+      {
+        "rank": 5,
+        "hasContact": false,
         "service": "interior designer, 3D visualisation, drafting/CAD",
         "source": "Facebook group",
         "postedIn": "Sri Lankan Interior Design; Interior Design Sri Lanka",
         "timestamp": "2026-11-17T19:52:12.000Z",
         "text": "We’re Hiring: Freelance / Project-Based 3D Visualizer / CAD Designer | Idenor Global (Pvt) Ltd Idenor Global (Pvt) Ltd is looking for a talented 3D Visualize...",
         "postUrl": "https://www.facebook.com/groups/654663095107350/posts/2265069600733350/"
-      },
-      {
-        "rank": 5,
-        "hasContact": false,
-        "service": "contractor/builder, construction",
-        "source": "Facebook group",
-        "postedIn": "Architects in Sri Lanka",
-        "timestamp": "2026-11-13T01:40:00.000Z",
-        "text": "Hi everyone, Hi everyone, I’m looking for a reliable and experienced house construction contractor or construction team in the Colombo area. My requirements:...",
-        "postUrl": "https://www.facebook.com/groups/111390542318487/posts/26976238915406952/"
       }
     ]
   }
