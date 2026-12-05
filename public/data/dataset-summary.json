@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T19:17:52.269Z",
+  "builtAt": "2026-12-05T19:53:57.585Z",
   "columns": [
     "source",
     "dataset",
@@ -24,9 +24,9 @@
     "author_url",
     "region"
   ],
-  "totalRows": 5565,
+  "totalRows": 5572,
   "globalRows": 1639,
-  "rowsBeforeDedupe": 9711,
+  "rowsBeforeDedupe": 9718,
   "duplicatesRemoved": 4146,
   "duplicatesBySource": {
     "groups": 747,
@@ -36,11 +36,11 @@
     "bluesky": 38,
     "global": 3361
   },
-  "facebookGroupRows": 2025,
+  "facebookGroupRows": 2026,
   "xRows": 0,
   "redditRows": 200,
-  "linkedinRows": 5,
-  "linkedinSriLankaRows": 1,
+  "linkedinRows": 11,
+  "linkedinSriLankaRows": 4,
   "blueskyRows": 1696,
   "datasets": [
     {
@@ -60,7 +60,7 @@
       "label": "EPFS Community Sri Lanka - 100% Free - Public Group",
       "category": "epfs",
       "enabled": true,
-      "rows": 658
+      "rows": 659
     },
     {
       "label": "EPFS Community Sri Lanka (private group - cannot be collected)",
@@ -119,7 +119,7 @@
       "label": "\"looking for\" \"interior designer\" Colombo",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 0
+      "rows": 2
     },
     {
       "label": "\"looking for\" \"3D visualizer\" \"Sri Lanka\"",
@@ -131,7 +131,7 @@
       "label": "\"need\" architect OR contractor Colombo renovation",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 0
+      "rows": 2
     },
     {
       "label": "\"looking for\" freelance \"3D visualizer\"",
@@ -143,7 +143,7 @@
       "label": "\"looking for\" freelance \"3D rendering\" architectural",
       "category": "remote",
       "enabled": true,
-      "rows": 0
+      "rows": 2
     },
     {
       "label": "\"looking for\" freelance drafter AutoCAD",
@@ -167,6 +167,16 @@
   "preview": [
     {
       "source": "facebook-group",
+      "timestamp": "2026-12-05T19:44:20.000Z",
+      "text": "මේ පුද්ගලයා සොයා ගැනීමට සපෝටි ඵකක් දෙන්න. මුදල් වංචාවක් කරලා අතුරුදහ් වෙලා",
+      "category": "",
+      "sentiment": "",
+      "language": "",
+      "likes": "0",
+      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
+    },
+    {
+      "source": "facebook-group",
       "timestamp": "2026-12-05T19:02:09.000Z",
       "text": "URGENT HIRING!\nURGENT HIRING!\nCarpenters \n\nPainters \n\nHelpers \n\nCAN START IMMEDIATELY\n\nVISA ACCOMMODATIONS PROVIDED COMPANY \n\nEmail:alhijaztech@gmail.com\n\nMo...",
       "category": "",
@@ -184,16 +194,6 @@
       "language": "",
       "likes": "0",
       "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
-    },
-    {
-      "source": "facebook-group",
-      "timestamp": "2026-12-05T18:19:46.000Z",
-      "text": "Excellent finish from our Midella ceiling product just as promised!!!\n\nCall on +94 (077) 209 4484 or WhatsApp on +94 (77) 317 5838.",
-      "category": "",
-      "sentiment": "",
-      "language": "",
-      "likes": "0",
-      "group_name": "Architects in Sri Lanka"
     },
     {
       "source": "reddit",
@@ -227,33 +227,33 @@
     },
     {
       "source": "linkedin",
-      "timestamp": "2026-10-02T23:58:40.346Z",
-      "text": "We are looking for a Freelance Architectural Drafter to support our ongoing projects.\n\nCandidates with strong drafting skills and experience in architectural...",
+      "timestamp": "2026-11-17T15:13:44.340Z",
+      "text": "Hiring Alert : 3D Visualiser 🎨✨\n\nA friend of mine is hiring a 3D Visualiser.\nAre you passionate about bringing architectural and interior designs to life th...",
+      "category": "Person",
+      "sentiment": "",
+      "language": "",
+      "likes": "1",
+      "group_name": "search: \"looking for\" freelance \"3D rendering\" architectural"
+    },
+    {
+      "source": "linkedin",
+      "timestamp": "2026-11-06T08:23:40.478Z",
+      "text": "Sharing for better reach..",
+      "category": "Person",
+      "sentiment": "",
+      "language": "",
+      "likes": "3",
+      "group_name": "search: \"looking for\" \"interior designer\" Colombo"
+    },
+    {
+      "source": "linkedin",
+      "timestamp": "2026-11-06T06:01:45.804Z",
+      "text": "We're Expanding Our Freelance Interior Designer Network!\nMOOI Interior Studio | Sri Lanka\n\nAre you a creative, talented, and committed interior designer look...",
       "category": "Organization",
       "sentiment": "",
       "language": "",
-      "likes": "25",
-      "group_name": "LinkedIn (post list)"
-    },
-    {
-      "source": "linkedin",
-      "timestamp": "2026-09-16T10:42:18.040Z",
-      "text": "Freelance 3D Visualizer Required | Furniture & Interior Design\nWe are looking for a talented Freelance 3D Visualizer to collaborate with our furniture & inte...",
-      "category": "Person",
-      "sentiment": "",
-      "language": "",
-      "likes": "27",
-      "group_name": "LinkedIn (post list)"
-    },
-    {
-      "source": "linkedin",
-      "timestamp": "2026-06-10T19:13:33.132Z",
-      "text": "Looking for 3d visualizer as a freelancer.",
-      "category": "Person",
-      "sentiment": "",
-      "language": "",
-      "likes": "124",
-      "group_name": "LinkedIn (post list)"
+      "likes": "3",
+      "group_name": "search: \"looking for\" \"interior designer\" Colombo"
     },
     {
       "source": "global",

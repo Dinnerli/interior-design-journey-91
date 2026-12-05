@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-05T19:17:51.761Z",
+  "lastRunAt": "2026-12-05T19:51:52.866Z",
   "searchesConfigured": 9,
   "postsListed": 5,
   "status": "success",
-  "message": "BRIGHTDATA_SERP_ZONE is not set, so only the listed posts were checked (no new searches).",
-  "postLinksFound": 5,
-  "postsReturned": 0,
-  "newPosts": 0,
-  "totalPosts": 5,
-  "sriLankaPosts": 1
+  "message": "2 post(s) older than the age limit were left out.",
+  "postLinksFound": 13,
+  "postsReturned": 6,
+  "newPosts": 6,
+  "totalPosts": 11,
+  "sriLankaPosts": 4
 }
