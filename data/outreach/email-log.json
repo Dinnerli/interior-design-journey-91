@@ -1,0 +1,11 @@
+{
+  "emailed": [],
+  "lastRun": {
+    "at": "2026-12-05T19:18:32.540Z",
+    "pipelineRunId": "47557974739",
+    "sent": [],
+    "failed": [],
+    "status": "skipped",
+    "message": "GMAIL_USER and GMAIL_APP_PASSWORD are not set, so no emails were sent."
+  }
+}
