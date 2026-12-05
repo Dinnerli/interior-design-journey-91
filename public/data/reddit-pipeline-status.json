@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-05T17:32:35.049Z",
+  "lastRunAt": "2026-12-05T19:17:51.722Z",
   "subredditsConfigured": 2,
   "status": "skipped",
   "message": "REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET are not set - Reddit refuses requests without them. Add them as repository secrets to collect Reddit posts.",

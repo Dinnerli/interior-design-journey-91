@@ -1,11 +1,21 @@
 {
-  "builtAt": "2026-12-05T17:32:37.430Z",
+  "builtAt": "2026-12-05T19:17:53.601Z",
   "step1": {
     "file": "/data/step01_all_posts.xlsx",
-    "totalRows": 5557,
+    "totalRows": 5565,
     "globalRows": 1639,
     "leadRows": 12,
     "runs": [
+      {
+        "date": "2026-12-06",
+        "facebook": 8,
+        "x": 0,
+        "reddit": 0,
+        "linkedin": 0,
+        "bluesky": 0,
+        "total": 8,
+        "leads": 0
+      },
       {
         "date": "2026-12-05",
         "facebook": 299,

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T17:32:35.669Z",
+  "builtAt": "2026-12-05T19:17:52.269Z",
   "columns": [
     "source",
     "dataset",
@@ -24,19 +24,19 @@
     "author_url",
     "region"
   ],
-  "totalRows": 5557,
+  "totalRows": 5565,
   "globalRows": 1639,
-  "rowsBeforeDedupe": 9702,
-  "duplicatesRemoved": 4145,
+  "rowsBeforeDedupe": 9711,
+  "duplicatesRemoved": 4146,
   "duplicatesBySource": {
-    "groups": 746,
+    "groups": 747,
     "x": 0,
     "reddit": 0,
     "linkedin": 0,
     "bluesky": 38,
     "global": 3361
   },
-  "facebookGroupRows": 2017,
+  "facebookGroupRows": 2025,
   "xRows": 0,
   "redditRows": 200,
   "linkedinRows": 5,
@@ -60,7 +60,7 @@
       "label": "EPFS Community Sri Lanka - 100% Free - Public Group",
       "category": "epfs",
       "enabled": true,
-      "rows": 655
+      "rows": 658
     },
     {
       "label": "EPFS Community Sri Lanka (private group - cannot be collected)",
@@ -72,13 +72,13 @@
       "label": "Interior Design Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 366
+      "rows": 367
     },
     {
       "label": "Architects in Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 322
+      "rows": 326
     },
     {
       "label": "Sri Lankan Interior Design",
@@ -167,18 +167,18 @@
   "preview": [
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-05T16:44:02.000Z",
-      "text": "🏡 Turning Ideas into Beautiful Creations! 🪵\n\nFrom quality craftsmanship to modern designs, we create furniture that brings beauty, comfort, and elegance to...",
+      "timestamp": "2026-12-05T19:02:09.000Z",
+      "text": "URGENT HIRING!\nURGENT HIRING!\nCarpenters \n\nPainters \n\nHelpers \n\nCAN START IMMEDIATELY\n\nVISA ACCOMMODATIONS PROVIDED COMPANY \n\nEmail:alhijaztech@gmail.com\n\nMo...",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "Sri Lankan Interior Design"
+      "group_name": "Interior Design Sri Lanka"
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-05T16:43:08.000Z",
-      "text": "🚨 WAIT! DON’T SCROLL PAST THIS DEAL — YOU’LL REGRET MISSING IT! 😍🔥\n\nImagine getting that cloud-like comfort every single time you listen to music! ☁️🎧\n\nT...",
+      "timestamp": "2026-12-05T18:29:48.000Z",
+      "text": "මිනූ පුතාට ආදරෙන් හැදුන පෑන් කේක් මල් 🍓\n\nමේ idea එක මම මුලින් දැක්කේ @Momlifesrilanka අක්කාගේ පේජ් එකෙන් 🩵\n\nමේ පෑන් කේක් මික්ස් එක ගත්තේ Little Bites Japan...",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -187,13 +187,13 @@
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-05T16:39:00.000Z",
-      "text": "# Elderly Care, Home Care & Hospital Attendant Services in Colombo, Sri Lanka\n\nWhen a loved one needs support, finding compassionate and reliable care can be...",
+      "timestamp": "2026-12-05T18:19:46.000Z",
+      "text": "Excellent finish from our Midella ceiling product just as promised!!!\n\nCall on +94 (077) 209 4484 or WhatsApp on +94 (77) 317 5838.",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
+      "group_name": "Architects in Sri Lanka"
     },
     {
       "source": "reddit",
