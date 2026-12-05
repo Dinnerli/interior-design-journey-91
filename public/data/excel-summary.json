@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-05T16:34:37.322Z",
+  "builtAt": "2026-12-05T17:13:57.643Z",
   "step1": {
     "file": "/data/step01_all_posts.xlsx",
     "totalRows": 5552,
     "globalRows": 1639,
-    "leadRows": 19,
+    "leadRows": 12,
     "runs": [
       {
         "date": "2026-12-05",
@@ -14,7 +14,7 @@
         "linkedin": 5,
         "bluesky": 0,
         "total": 299,
-        "leads": 6
+        "leads": 5
       },
       {
         "date": "2026-11-30",
@@ -44,7 +44,7 @@
         "linkedin": 0,
         "bluesky": 369,
         "total": 887,
-        "leads": 4
+        "leads": 0
       },
       {
         "date": "2026-11-20",
@@ -64,7 +64,7 @@
         "linkedin": 0,
         "bluesky": 156,
         "total": 482,
-        "leads": 6
+        "leads": 4
       },
       {
         "date": "2026-11-16",
@@ -90,38 +90,18 @@
   },
   "step2": {
     "file": "/data/step02_service_requests.xlsx",
-    "rows": 19,
+    "rows": 12,
     "labelledCsv": {
       "file": "/data/step02_service_posts_labelled.csv",
-      "rows": 579,
-      "leads": 19
+      "rows": 227,
+      "leads": 12
     },
-    "withContact": 3,
+    "withContact": 1,
     "top": [
       {
         "rank": 1,
-        "hasContact": true,
-        "service": "carpenter",
-        "source": "Facebook group",
-        "postedIn": "Interior Design Sri Lanka",
-        "timestamp": "2026-11-21T04:02:59.000Z",
-        "text": "Looking for a Cabinet Maker / Carpenter! Looking for a Cabinet Maker / Carpenter! Need someone experienced to make a custom display cabinet similar to the at...",
-        "postUrl": "https://www.facebook.com/groups/175162353823750/posts/1876685553671413/"
-      },
-      {
-        "rank": 2,
-        "hasContact": true,
-        "service": "පේන්ටර් (painter)",
-        "source": "Facebook group",
-        "postedIn": "Interior Design Sri Lanka",
-        "timestamp": "2026-11-17T18:55:35.000Z",
-        "text": "ස්ප්‍රේ පේන්ටර්වරයෙකු අවශ්‍යයි! ස්ප්‍රේ පේන්ටර්වරයෙකු අවශ්‍යයි! Ratmalana ප්‍රදේශයේ පිහිටි අපගේ ආයතනයේ අලංකාර භාණ්ඩ (Decor Items) සඳහා ස්ප්‍රේ පේන්ටින් කටයුත...",
-        "postUrl": "https://www.facebook.com/groups/175162353823750/posts/1873308394009129/"
-      },
-      {
-        "rank": 3,
         "hasContact": false,
-        "service": "architect, 3D visualisation, landscaping",
+        "service": "architect, 3D visualisation",
         "source": "Facebook group",
         "postedIn": "Architects in Sri Lanka",
         "timestamp": "2026-11-14T07:38:56.000Z",
@@ -129,24 +109,44 @@
         "postUrl": "https://www.facebook.com/groups/111390542318487/posts/26994260523604791/"
       },
       {
-        "rank": 4,
+        "rank": 2,
         "hasContact": false,
-        "service": "architect, interior designer, 3D visualisation, drafting/CAD",
-        "source": "Facebook group",
-        "postedIn": "Architects in Sri Lanka",
-        "timestamp": "2026-12-04T06:00:41.000Z",
-        "text": "Have a project in mind? Send us a message and let's discuss your requirements. Every design begins with an idea. Turning that idea into a clear architectural...",
-        "postUrl": "https://www.facebook.com/groups/111390542318487/posts/27221925540838287/"
-      },
-      {
-        "rank": 5,
-        "hasContact": false,
-        "service": "interior designer, 3D visualisation, drafting/CAD",
+        "service": "3D visualisation, drafting/CAD",
         "source": "Facebook group",
         "postedIn": "Interior Design Sri Lanka",
         "timestamp": "2026-11-17T19:52:08.000Z",
         "text": "We’re Hiring: Freelance / Project-Based 3D Visualizer / CAD Designer | Idenor Global (Pvt) Ltd Idenor Global (Pvt) Ltd is looking for a talented 3D Visualize...",
         "postUrl": "https://www.facebook.com/groups/175162353823750/posts/1873343777338924/"
+      },
+      {
+        "rank": 3,
+        "hasContact": false,
+        "service": "3D visualisation, architect",
+        "source": "LinkedIn",
+        "postedIn": "LinkedIn (post list)",
+        "timestamp": "2026-05-16T16:00:23.569Z",
+        "text": "WE ARE HIRING — FREELANCE 3D ARCHITECTURAL VISUALIZER Company: Capital Line Location: Sri Lanka (Remote-Based) Job Type: Freelance / Project-Based About Us C...",
+        "postUrl": "https://www.linkedin.com/posts/capital-line-construction_we-are-hiring-freelance-3d-architectural-activity-7461445455676157952-Qc_i"
+      },
+      {
+        "rank": 4,
+        "hasContact": false,
+        "service": "architect",
+        "source": "Facebook group",
+        "postedIn": "Architects in Sri Lanka",
+        "timestamp": "2026-11-23T04:20:06.000Z",
+        "text": "Hello looking for a architect for a gym interior design for a very budget price Comment below 👇",
+        "postUrl": "https://www.facebook.com/groups/111390542318487/posts/27104397092591133/"
+      },
+      {
+        "rank": 5,
+        "hasContact": false,
+        "service": "interior designer",
+        "source": "Facebook group",
+        "postedIn": "Interior Design Sri Lanka",
+        "timestamp": "2026-11-18T14:01:21.000Z",
+        "text": "Looking for a good And experienced designer to get a office redesigned. Location - Kandy",
+        "postUrl": "https://www.facebook.com/groups/175162353823750/posts/1874041570602478/"
       }
     ]
   }

@@ -6,11 +6,11 @@
 //     collected, and a tab for the global dataset, which is not collected by the weekly runs.
 //
 //   Step 02 - public/data/step02_service_requests.xlsx
-//     Step 01 filtered to posts asking for an architectural/construction service
+//     Step 01 filtered to posts asking for an architecture service
 //     (see scripts/lib/service-requests.mjs), ranked with posts that include a phone number first.
 //
 //   Step 02 CSV - public/data/step02_service_posts_labelled.csv
-//     Every post that mentions an architectural/construction service, labelled is_lead Yes/No by the
+//     Every post that mentions an architecture service, labelled is_lead Yes/No by the
 //     same rule, leads first. Not de-duplicated, so a post shared in several groups appears once per group.
 //
 // Also writes public/data/excel-summary.json for the page.
@@ -47,7 +47,7 @@ const ROW_COLUMNS = [
   })),
 ];
 
-// A lead is a post asking for an architectural/construction service - the same test that picks Step 02's rows.
+// A lead is a post asking for an architecture service - the same test that picks Step 02's rows.
 const rows = parseCsv(await readFile(PATHS.combinedCsv, 'utf8')).map((r) => ({
   ...r,
   run_date: r.source === 'global' ? '' : runDateOf(r.collected_at),
@@ -169,7 +169,8 @@ await writeXlsx(OUT.step2, [
     columns: [{ header: 'Notes', key: 'note', width: 120 }],
     rows: [
       'Source: every row of the Step 01 workbook (all runs plus the global dataset).',
-      'A post is kept when it names an architectural or construction service (architect, contractor, house plan, renovation, mason, carpenter, plumber, roofing, ගෘහ නිර්මාණ, ඉදිකිරීම්, බාස් ...)',
+      'A post is kept when it names an architecture service (architect, house or building plan, interior designer, 3D visualisation, drafting/CAD, ගෘහ නිර්මාණ, ප්ලෑන් ...).',
+      'Building work (contractors, renovation, the word "construction") and trades (mason, carpenter, plumber, painter, roofing ...) are not counted.',
       'AND reads like a request (looking for, seeking, need, anyone recommend, quotation, අවශ්‍යයි, හොයනවා ...),',
       'and its request wording outweighs advert or job-post wording (we offer, contact us, for sale, prices, we are hiring ...).',
       'Relevance = 3 x request signals + service terms - 3 x advert signals. Posts scoring under 3 are left out.',

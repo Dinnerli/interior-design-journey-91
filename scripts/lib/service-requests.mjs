@@ -1,45 +1,23 @@
-// Step 02 filter: picks posts where someone is asking for an architectural or construction
-// service, and pulls out any phone numbers so those leads can be ranked first.
+// Step 02 filter: picks posts where someone is asking for an architecture service (architect,
+// house plans, interior design, 3D visualisation, drafting/CAD), and pulls out any phone numbers so
+// those leads can be ranked first.
 //
 // A post qualifies when a request phrase (looking for, need, anyone recommend, අවශ්‍යයි...) points
-// at a service (architect, contractor, house plan, mason...) in the same sentence - "looking for an
-// architect", "ස්ප්‍රේ පේන්ටර්වරයෙකු අවශ්‍යයි" - and that outweighs advert/job-post wording
+// at a service (architect, house plan, interior designer...) in the same sentence - "looking for an
+// architect", "ගෘහ නිර්මාණ ශිල්පියෙකු අවශ්‍යයි" - and that outweighs advert/job-post wording
 // (we offer, for sale, we're hiring...) and ideas/advice-only wording.
 // Matching is keyword based, in English, Singlish and Sinhala; tune the lists below.
 
+// Architecture services only. Building work (contractors, renovation, the bare word "construction")
+// and trades (mason, carpenter, plumber, painter, tiling, roofing...) are deliberately left out.
 const SERVICE_TERMS = [
   ['architect', /\barchitect(?:s|ural\s+(?:design|services?|firm|plans?|drawings?))?\b/i],
-  ['contractor/builder', /\b(?:contractors?|builders?|building\s+company|construction\s+company)\b/i],
-  ['construction', /\bconstruct(?:ion|ing)?\b/i],
   ['house/building plan', /\b(?:house|home|building|approval|2d|3d)\s+plans?\b|\bplan\s+(?:approval|drawings?)\b/i],
-  ['build a house', /\bbuild(?:ing)?\s+(?:a|an|my|our)?\s*(?:new\s+)?(?:house|home|annex|villa|cabana|building|shop|office)\b/i],
-  ['renovation', /\b(?:renovat\w*|remodel\w*|refurbish\w*|house\s+extension)\b/i],
-  ['interior designer', /\b(?:interior\s+)?designers?\b|\binterior\s+design\s+(?:services?|company|firm|work)\b|\b(?:office|house|home|shop|showroom)\s+(?:re)?design(?:ed)?\b/i],
-  ['engineer', /\b(?:structural|civil)\s+engineers?\b/i],
-  ['quantity surveyor/estimate', /\bquantity\s+surveyors?\b|\bBOQ\b|\bcost\s+estimate\b/i],
-  ['mason', /\bmasons?\b|\bmasonry\b|\bbaas\b/i],
-  ['carpenter', /\bcarpent\w*|\bjoinery\b/i],
-  ['plumber', /\bplumb(?:er|ers|ing)\b/i],
-  ['electrician', /\belectricians?\b|\bhouse\s+wiring\b/i],
-  ['painter', /\b(?:house\s+|wall\s+|spray\s+)?painters?\b/i],
-  ['roof/ceiling', /\broof(?:ing|s)?\b|\bceilings?\b/i],
-  ['tiling', /\btil(?:er|ers|ing)\b|\btile\s+work\b/i],
-  ['waterproofing', /\bwater\s*proof\w*/i],
-  ['aluminium/steel work', /\balumini?um\s+(?:work|fabricat\w*|windows?|doors?)|\bsteel\s+(?:work|fabricat\w*)|\bwelding\b/i],
-  ['landscaping', /\blandscap\w*/i],
+  ['interior designer', /\b(?:interior|house|home)\s+designers?\b|\binterior\s+design\s+(?:services?|company|firm|work)\b|\b(?:office|house|home|shop|showroom)\s+(?:re)?design(?:ed)?\b/i],
   ['3D visualisation', /\b3d\s*(?:visuali[sz]\w*|render\w*|model(?:l?er|l?ing)s?|artists?)\b|\barchitectural\s+visuali[sz]\w*|\brender(?:ing)?\s+artists?\b|\bphotorealistic\s+render\w*/i],
   ['drafting/CAD', /\bdraft(?:er|ers|sman|smen|sperson|ing)\b|\bautocad\b|\brevit\b|\bcad\s+(?:drawings?|work|technician)\b/i],
   ['ගෘහ නිර්මාණ (architecture)', /ගෘහ\s*නිර්මාණ/],
-  ['ඉදිකිරීම් (construction)', /ඉදිකිරීම|ඉදි\s*කිරීම|ඉදිකරන/],
-  ['කොන්ත්‍රාත් (contract)', /කොන්ත්‍රාත්|කොන්ට්‍රැක්ට/],
-  ['බාස් (mason)', /බාස්/],
-  ['වඩු (carpenter)', /වඩු/],
-  ['පේන්ටර් (painter)', /පේන්ටර්/],
-  ['ප්ලම්බර් (plumber)', /ප්ලම්බ/],
   ['සැලසුම් (plan)', /නිවාස\s*සැලසුම|ගෙයක\s*ප්ලෑන්|ප්ලෑන්|සැලැස්ම/],
-  ['ගෙයක් හදන්න (build a house)', /ගෙයක්\s*හද|ගෙදර\s*හද|නිවසක්\s*ඉදි/],
-  ['ටයිල් (tiling)', /ටයිල්/],
-  ['වහල (roof)', /වහල/],
 ];
 
 // English phrases come before the service they ask for ("looking for an architect");
@@ -81,11 +59,11 @@ function requestWindow(text, start, end, direction) {
 const OFFER_TERMS = [
   ['we offer', /\bwe\s+(?:offer|provide|are\s+(?:a|an|the|offering|providing|specialists?)|do\s+all|specialize|specialise|undertake|build|design|turn|deliver|have)\b/i],
   ['our services', /\bour\s+(?:services?|team|projects?|company|showroom|collection|products?|packages?)\b/i],
-  ['contact us', /\b(?:contact|call|whatsapp|inbox|dm|message)\s+(?:us|now|today)\b/i],
+  ['contact us', /\b(?:contact|call|whatsapp|inbox|dm|message)\s+(?:us|now|today)\b|\bsend\s+us\s+a\s+message\b|\blet['’]s\s+discuss\b/i],
   ['order/sale', /\border\s+now\b|\bfor\s+(?:sale|rent)\b|\bbuy\s+now\b|\bbook\s+(?:your|a|now)\b|\bfree\s+consultation\b/i],
   ['price/offer', /\b(?:discount|special\s+offer|best\s+price|packages?\s+(?:start|from))\b|\brs\.?\s*\d/i],
   ['job post', /\bwe['’]?re\s+hiring\b|\bwe\s+are\s+hiring\b|\bvacanc(?:y|ies)\b|\bjoin\s+(?:our|the)\s+(?:\w+\s+)?team\b|\b(?:send|submit)\s+your\s+(?:cv|resume)\b|\binterested\s+candidates\b|\bfull[-\s]time\b|\bapply\s+(?:now|via|here|before)\b|\bsalary\b/i],
-  ['rhetorical ad question', /\blooking\s+for\s+[^.?!\n]{0,80}\?|(?:සොයනවාද|හොයනවාද)/i],
+  ['rhetorical ad question', /\blooking\s+for\s+[^.?!\n]{0,160}\?|(?:සොයනවාද|හොයනවාද)/i],
   ['advert (Sinhala)', /අප\s*සතුව|අපි\s*කරනවා|අපෙන්|ඇණවුම්|මිලට|ලබා\s*දෙනවා/],
 ];
 

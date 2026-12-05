@@ -295,7 +295,7 @@ const Datasets = () => {
                 </>
               )}
               . Every row has an <span className="text-neutral-900">is_lead</span> column (Yes/No) marking posts
-              that ask for an architectural or construction service
+              that ask for an architecture service
               {workbooks?.step1.leadRows !== undefined && <> ({count(workbooks.step1.leadRows)} so far)</>}.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
@@ -327,11 +327,12 @@ const Datasets = () => {
 
           <div className="border border-neutral-200 p-6 sm:p-8 flex flex-col">
             <StepLabel step="02" />
-            <h2 className="mt-2 text-xl font-display font-medium">Architecture &amp; construction requests</h2>
+            <h2 className="mt-2 text-xl font-display font-medium">Architecture requests</h2>
             <p className="mt-2 text-sm text-neutral-600">
-              Step 01 filtered down to posts where someone is asking for an architect, contractor, builder, house plan,
-              renovation or a trade such as a mason, carpenter or plumber. Adverts and job posts are left out;
-              freelance and project-based requests are kept.
+              Step 01 filtered down to posts where someone is asking for an architecture service: an architect, a
+              house or building plan, an interior designer, 3D visualisation or drafting/CAD. Building work and
+              trades (contractors, renovation, masons, plumbers...) are not included. Adverts and job posts are left
+              out; freelance and project-based requests are kept.
             </p>
             <p className="mt-3 text-sm text-neutral-600">
               Sri Lanka comes first. LinkedIn posts from overseas count only for work that can be done online
@@ -568,7 +569,7 @@ const Datasets = () => {
         <h3 className="text-lg font-display font-medium mb-4">Top requests from Step 02</h3>
         {workbooks && workbooks.step2.top.length === 0 ? (
           <p className="mb-12 border border-dashed border-neutral-300 p-4 text-sm text-neutral-600">
-            No architecture or construction requests in the collected posts yet.
+            No architecture requests in the collected posts yet.
           </p>
         ) : (
           <ol className="mb-12 divide-y divide-neutral-200 border-y border-neutral-200">
