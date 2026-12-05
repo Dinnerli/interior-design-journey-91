@@ -1,19 +1,19 @@
 {
-  "builtAt": "2026-12-05T17:13:57.643Z",
+  "builtAt": "2026-12-05T17:32:37.430Z",
   "step1": {
     "file": "/data/step01_all_posts.xlsx",
-    "totalRows": 5552,
+    "totalRows": 5557,
     "globalRows": 1639,
     "leadRows": 12,
     "runs": [
       {
         "date": "2026-12-05",
-        "facebook": 294,
+        "facebook": 299,
         "x": 0,
         "reddit": 0,
         "linkedin": 5,
         "bluesky": 0,
-        "total": 299,
+        "total": 304,
         "leads": 5
       },
       {
@@ -93,7 +93,7 @@
     "rows": 12,
     "labelledCsv": {
       "file": "/data/step02_service_posts_labelled.csv",
-      "rows": 227,
+      "rows": 228,
       "leads": 12
     },
     "withContact": 1,

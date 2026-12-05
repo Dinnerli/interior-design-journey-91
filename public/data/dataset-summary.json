@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T17:13:32.507Z",
+  "builtAt": "2026-12-05T17:32:35.669Z",
   "columns": [
     "source",
     "dataset",
@@ -24,19 +24,19 @@
     "author_url",
     "region"
   ],
-  "totalRows": 5552,
+  "totalRows": 5557,
   "globalRows": 1639,
-  "rowsBeforeDedupe": 9696,
-  "duplicatesRemoved": 4144,
+  "rowsBeforeDedupe": 9702,
+  "duplicatesRemoved": 4145,
   "duplicatesBySource": {
-    "groups": 745,
+    "groups": 746,
     "x": 0,
     "reddit": 0,
     "linkedin": 0,
     "bluesky": 38,
     "global": 3361
   },
-  "facebookGroupRows": 2012,
+  "facebookGroupRows": 2017,
   "xRows": 0,
   "redditRows": 200,
   "linkedinRows": 5,
@@ -60,7 +60,7 @@
       "label": "EPFS Community Sri Lanka - 100% Free - Public Group",
       "category": "epfs",
       "enabled": true,
-      "rows": 652
+      "rows": 655
     },
     {
       "label": "EPFS Community Sri Lanka (private group - cannot be collected)",
@@ -84,7 +84,7 @@
       "label": "Sri Lankan Interior Design",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 462
+      "rows": 464
     }
   ],
   "xProfiles": [],
@@ -167,18 +167,8 @@
   "preview": [
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-05T15:59:07.000Z",
-      "text": "Available Now — Islamic Calligraphy Frames 🎊\r\n.\r\n— Aslith’z Gallery —\r\n📨 0779678653",
-      "category": "",
-      "sentiment": "",
-      "language": "",
-      "likes": "0",
-      "group_name": "Interior Design Sri Lanka"
-    },
-    {
-      "source": "facebook-group",
-      "timestamp": "2026-12-05T15:55:58.000Z",
-      "text": "ഇന്നത്തെ സൈറ്റ് വർക്ക്‌ ആണ് ഹാൾ പാർട്ടീഷൻ കമ്പ്ലീറ്റ് ആയില്ല കുറച്ചു കൂടി ഉണ്ട്.. #aluminiumfabrication #hallpartition #bedroomdesign #modularkitchen #Alumin...",
+      "timestamp": "2026-12-05T16:44:02.000Z",
+      "text": "🏡 Turning Ideas into Beautiful Creations! 🪵\n\nFrom quality craftsmanship to modern designs, we create furniture that brings beauty, comfort, and elegance to...",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -187,18 +177,28 @@
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-05T15:50:04.000Z",
-      "text": "🔴 7500 Sqft Fully Furnished Hotel Property with 15 Rooms & 15 Attached Bathrooms, for Rent in Bambalapitiya\r\n\r\nConveniently located close to Marine Drive & ...",
+      "timestamp": "2026-12-05T16:43:08.000Z",
+      "text": "🚨 WAIT! DON’T SCROLL PAST THIS DEAL — YOU’LL REGRET MISSING IT! 😍🔥\n\nImagine getting that cloud-like comfort every single time you listen to music! ☁️🎧\n\nT...",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "EPFS Community for Free"
+      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
+    },
+    {
+      "source": "facebook-group",
+      "timestamp": "2026-12-05T16:39:00.000Z",
+      "text": "# Elderly Care, Home Care & Hospital Attendant Services in Colombo, Sri Lanka\n\nWhen a loved one needs support, finding compassionate and reliable care can be...",
+      "category": "",
+      "sentiment": "",
+      "language": "",
+      "likes": "0",
+      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
     },
     {
       "source": "reddit",
       "timestamp": "2026-11-16T07:41:05Z",
-      "text": "What do you think will happen to vehicle prices in Sri Lanka next year?\r\n\r\nNow that the budget has been announced, what do you think will happen to vehicle p...",
+      "text": "What do you think will happen to vehicle prices in Sri Lanka next year?\n\nNow that the budget has been announced, what do you think will happen to vehicle pri...",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -218,7 +218,7 @@
     {
       "source": "reddit",
       "timestamp": "2026-11-16T05:20:39Z",
-      "text": "How to become a Lecturer at a Sri Lankan government university?\r\n\r\nHi all! I would love some advice from anyone in Sri Lankan academia on how to get on the l...",
+      "text": "How to become a Lecturer at a Sri Lankan government university?\n\nHi all! I would love some advice from anyone in Sri Lankan academia on how to get on the lec...",
       "category": "",
       "sentiment": "",
       "language": "",
