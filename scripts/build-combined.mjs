@@ -35,13 +35,43 @@ for (const ds of config.datasets ?? []) {
   datasets.push({ id: ds.id, license: ds.license ?? '', rows: raw.length });
 }
 
-const groupRows = await readRows(PATHS.groupsCsv);
-const xRows = await readRows(PATHS.xCsv);
-const redditRows = await readRows(PATHS.redditCsv);
-const blueskyRows = await readRows(PATHS.blueskyCsv); // no longer collected; earlier rows are kept
-const linkedinRows = await readRows(PATHS.linkedinCsv);
+const raw = {
+  groups: await readRows(PATHS.groupsCsv),
+  x: await readRows(PATHS.xCsv),
+  reddit: await readRows(PATHS.redditCsv),
+  linkedin: await readRows(PATHS.linkedinCsv),
+  bluesky: await readRows(PATHS.blueskyCsv), // no longer collected; earlier rows are kept
+  global: globalRows,
+};
 
-const combined = [...groupRows, ...xRows, ...redditRows, ...linkedinRows, ...blueskyRows, ...globalRows];
+// ---- Remove duplicates ------------------------------------------------------------------------
+// The same post often appears more than once: shared in several Facebook groups, collected again by
+// a later run, or repeated in the global dataset. Posts with the same text (ignoring case, spacing and
+// styled characters) are kept once. The copy kept is a collected post rather than a global one, then
+// the one collected first, then the one posted first. The per-source CSVs keep every copy.
+const dedupeKey = (r) => String(r.text ?? '').normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
+const preferred = (a, b) =>
+  Number(a.source === 'global') - Number(b.source === 'global') ||
+  String(a.collected_at || '9').localeCompare(String(b.collected_at || '9')) ||
+  String(a.timestamp || '9').localeCompare(String(b.timestamp || '9'));
+const best = new Map();
+for (const r of Object.values(raw).flat()) {
+  const key = dedupeKey(r) || `${r.source}|${r.post_id}`;
+  const current = best.get(key);
+  if (!current || preferred(r, current) < 0) best.set(key, r);
+}
+const kept = new Set(best.values());
+const dedupe = (rows) => rows.filter((r) => kept.has(r));
+const groupRows = dedupe(raw.groups);
+const xRows = dedupe(raw.x);
+const redditRows = dedupe(raw.reddit);
+const linkedinRows = dedupe(raw.linkedin);
+const blueskyRows = dedupe(raw.bluesky);
+const uniqueGlobalRows = dedupe(raw.global);
+const rawTotal = Object.values(raw).reduce((n, rows) => n + rows.length, 0);
+const duplicates = Object.fromEntries(Object.entries(raw).map(([name, rows]) => [name, rows.length - dedupe(rows).length]));
+
+const combined = [...groupRows, ...xRows, ...redditRows, ...linkedinRows, ...blueskyRows, ...uniqueGlobalRows];
 await writeFile(PATHS.combinedCsv, toCsv(combined, COLUMNS));
 
 const groupsConfig = await readJson(PATHS.groupsConfig);
@@ -69,7 +99,10 @@ await writeFile(
       builtAt: new Date().toISOString(),
       columns: COLUMNS,
       totalRows: combined.length,
-      globalRows: globalRows.length,
+      globalRows: uniqueGlobalRows.length,
+      rowsBeforeDedupe: rawTotal,
+      duplicatesRemoved: rawTotal - combined.length,
+      duplicatesBySource: duplicates,
       facebookGroupRows: groupRows.length,
       xRows: xRows.length,
       redditRows: redditRows.length,
@@ -112,7 +145,7 @@ await writeFile(
         ...xRows.slice(0, 3),
         ...redditRows.slice(0, 3),
         ...linkedinRows.slice(0, 3),
-        ...globalRows.slice(0, 4),
+        ...uniqueGlobalRows.slice(0, 4),
       ].map(preview),
     },
     null,
@@ -121,5 +154,5 @@ await writeFile(
 );
 
 console.log(
-  `Combined dataset: ${combined.length} rows (${globalRows.length} global, ${groupRows.length} from Facebook groups, ${xRows.length} from X, ${redditRows.length} from Reddit, ${linkedinRows.length} from LinkedIn, ${blueskyRows.length} earlier Bluesky rows).`,
+  `Combined dataset: ${combined.length} rows (${uniqueGlobalRows.length} global, ${groupRows.length} from Facebook groups, ${xRows.length} from X, ${redditRows.length} from Reddit, ${linkedinRows.length} from LinkedIn, ${blueskyRows.length} earlier Bluesky rows) after removing ${rawTotal - combined.length} duplicates.`,
 );

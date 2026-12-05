@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T16:33:30.802Z",
+  "builtAt": "2026-12-05T16:34:35.063Z",
   "columns": [
     "source",
     "dataset",
@@ -24,14 +24,24 @@
     "author_url",
     "region"
   ],
-  "totalRows": 9696,
-  "globalRows": 5000,
-  "facebookGroupRows": 2757,
+  "totalRows": 5552,
+  "globalRows": 1639,
+  "rowsBeforeDedupe": 9696,
+  "duplicatesRemoved": 4144,
+  "duplicatesBySource": {
+    "groups": 745,
+    "x": 0,
+    "reddit": 0,
+    "linkedin": 0,
+    "bluesky": 38,
+    "global": 3361
+  },
+  "facebookGroupRows": 2012,
   "xRows": 0,
   "redditRows": 200,
   "linkedinRows": 5,
   "linkedinSriLankaRows": 1,
-  "blueskyRows": 1734,
+  "blueskyRows": 1696,
   "datasets": [
     {
       "id": "haoxianc/kalashnikov1405_facebook-text-classification",
@@ -44,13 +54,13 @@
       "label": "EPFS Community for Free",
       "category": "epfs",
       "enabled": true,
-      "rows": 240
+      "rows": 210
     },
     {
       "label": "EPFS Community Sri Lanka - 100% Free - Public Group",
       "category": "epfs",
       "enabled": true,
-      "rows": 780
+      "rows": 652
     },
     {
       "label": "EPFS Community Sri Lanka (private group - cannot be collected)",
@@ -62,19 +72,19 @@
       "label": "Interior Design Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 531
+      "rows": 366
     },
     {
       "label": "Architects in Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 497
+      "rows": 322
     },
     {
       "label": "Sri Lankan Interior Design",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 709
+      "rows": 462
     }
   ],
   "xProfiles": [],
@@ -157,18 +167,18 @@
   "preview": [
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-05T16:01:51.000Z",
-      "text": "House for rent in dehiwala \nAttidiya\nHalf month agent  fee applied\nDm for more details",
+      "timestamp": "2026-12-05T15:59:07.000Z",
+      "text": "Available Now — Islamic Calligraphy Frames 🎊\r\n.\r\n— Aslith’z Gallery —\r\n📨 0779678653",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
+      "group_name": "Interior Design Sri Lanka"
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-05T15:59:44.000Z",
-      "text": "Available Now — Islamic Calligraphy Frames 🎊\n.\n— Aslith’z Gallery —\n📨 0779678653",
+      "timestamp": "2026-12-05T15:55:58.000Z",
+      "text": "ഇന്നത്തെ സൈറ്റ് വർക്ക്‌ ആണ് ഹാൾ പാർട്ടീഷൻ കമ്പ്ലീറ്റ് ആയില്ല കുറച്ചു കൂടി ഉണ്ട്.. #aluminiumfabrication #hallpartition #bedroomdesign #modularkitchen #Alumin...",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -177,18 +187,18 @@
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-05T15:59:07.000Z",
-      "text": "Available Now — Islamic Calligraphy Frames 🎊\n.\n— Aslith’z Gallery —\n📨 0779678653",
+      "timestamp": "2026-12-05T15:50:04.000Z",
+      "text": "🔴 7500 Sqft Fully Furnished Hotel Property with 15 Rooms & 15 Attached Bathrooms, for Rent in Bambalapitiya\r\n\r\nConveniently located close to Marine Drive & ...",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "Interior Design Sri Lanka"
+      "group_name": "EPFS Community for Free"
     },
     {
       "source": "reddit",
       "timestamp": "2026-11-16T07:41:05Z",
-      "text": "What do you think will happen to vehicle prices in Sri Lanka next year?\n\nNow that the budget has been announced, what do you think will happen to vehicle pri...",
+      "text": "What do you think will happen to vehicle prices in Sri Lanka next year?\r\n\r\nNow that the budget has been announced, what do you think will happen to vehicle p...",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -208,7 +218,7 @@
     {
       "source": "reddit",
       "timestamp": "2026-11-16T05:20:39Z",
-      "text": "How to become a Lecturer at a Sri Lankan government university?\n\nHi all! I would love some advice from anyone in Sri Lankan academia on how to get on the lec...",
+      "text": "How to become a Lecturer at a Sri Lankan government university?\r\n\r\nHi all! I would love some advice from anyone in Sri Lankan academia on how to get on the l...",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -247,39 +257,39 @@
     },
     {
       "source": "global",
-      "timestamp": "2024-11-25 10:10:00",
-      "text": "Mental health matters. Take a break. 🎉",
-      "category": "health_wellness",
-      "sentiment": "negative",
-      "language": "hi",
-      "likes": "4"
-    },
-    {
-      "source": "global",
-      "timestamp": "2025-03-28 14:41:00",
-      "text": "Having trouble logging into my Stark account—any fix?",
-      "category": "customer_support",
-      "sentiment": "neutral",
-      "language": "en",
-      "likes": "8"
-    },
-    {
-      "source": "global",
-      "timestamp": "2025-05-20 02:31:00",
-      "text": "When you open the fridge and forget why you came: 🔥 #relatable",
-      "category": "meme_joke",
+      "timestamp": "2024-02-25 04:12:00",
+      "text": "Transfer rumor: J. Smith to City?",
+      "category": "sports",
       "sentiment": "positive",
       "language": "en",
-      "likes": "74"
+      "likes": "53"
     },
     {
       "source": "global",
-      "timestamp": "2025-01-31 16:39:00",
-      "text": "In-depth: What market rally means for New York.",
-      "category": "news",
+      "timestamp": "2023-10-25 10:14:00",
+      "text": "Matchday! Lions vs Tigers at 8pm. Predictions?",
+      "category": "sports",
       "sentiment": "neutral",
       "language": "en",
-      "likes": "10"
+      "likes": "86"
+    },
+    {
+      "source": "global",
+      "timestamp": "2025-05-07 02:41:00",
+      "text": "Exclusive: sneakers bundle for $171!",
+      "category": "promotion",
+      "sentiment": "positive",
+      "language": "fr",
+      "likes": "36"
+    },
+    {
+      "source": "global",
+      "timestamp": "2023-01-17 22:12:00",
+      "text": "Tough loss for Royals. Refs were wild.",
+      "category": "sports",
+      "sentiment": "positive",
+      "language": "en",
+      "likes": "23"
     }
   ]
 }

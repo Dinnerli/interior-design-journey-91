@@ -1,70 +1,70 @@
 {
-  "builtAt": "2026-12-05T16:33:32.917Z",
+  "builtAt": "2026-12-05T16:34:37.322Z",
   "step1": {
     "file": "/data/step01_all_posts.xlsx",
-    "totalRows": 9696,
-    "globalRows": 5000,
-    "leadRows": 21,
+    "totalRows": 5552,
+    "globalRows": 1639,
+    "leadRows": 19,
     "runs": [
       {
         "date": "2026-12-05",
-        "facebook": 418,
+        "facebook": 294,
         "x": 0,
         "reddit": 0,
         "linkedin": 5,
         "bluesky": 0,
-        "total": 423,
+        "total": 299,
         "leads": 6
       },
       {
         "date": "2026-11-30",
-        "facebook": 404,
+        "facebook": 301,
         "x": 0,
         "reddit": 0,
         "linkedin": 0,
-        "bluesky": 200,
-        "total": 604,
+        "bluesky": 198,
+        "total": 499,
         "leads": 0
       },
       {
         "date": "2026-11-23",
-        "facebook": 354,
+        "facebook": 239,
         "x": 0,
         "reddit": 0,
         "linkedin": 0,
-        "bluesky": 161,
-        "total": 515,
+        "bluesky": 154,
+        "total": 393,
         "leads": 2
       },
       {
         "date": "2026-11-21",
-        "facebook": 706,
+        "facebook": 518,
         "x": 0,
         "reddit": 0,
         "linkedin": 0,
-        "bluesky": 374,
-        "total": 1080,
+        "bluesky": 369,
+        "total": 887,
         "leads": 4
       },
       {
         "date": "2026-11-20",
-        "facebook": 361,
+        "facebook": 254,
         "x": 0,
         "reddit": 0,
         "linkedin": 0,
-        "bluesky": 181,
-        "total": 542,
+        "bluesky": 175,
+        "total": 429,
         "leads": 0
       },
       {
         "date": "2026-11-18",
-        "facebook": 419,
+        "facebook": 326,
         "x": 0,
         "reddit": 0,
         "linkedin": 0,
         "bluesky": 156,
-        "total": 575,
-        "leads": 8
+        "total": 482,
+        "leads": 6
       },
       {
         "date": "2026-11-16",
@@ -72,18 +72,18 @@
         "x": 0,
         "reddit": 64,
         "linkedin": 0,
-        "bluesky": 158,
-        "total": 222,
+        "bluesky": 154,
+        "total": 218,
         "leads": 0
       },
       {
         "date": "2026-11-14",
-        "facebook": 95,
+        "facebook": 80,
         "x": 0,
         "reddit": 136,
         "linkedin": 0,
-        "bluesky": 504,
-        "total": 735,
+        "bluesky": 490,
+        "total": 706,
         "leads": 1
       }
     ]
@@ -93,8 +93,8 @@
     "rows": 19,
     "labelledCsv": {
       "file": "/data/step02_service_posts_labelled.csv",
-      "rows": 795,
-      "leads": 21
+      "rows": 579,
+      "leads": 19
     },
     "withContact": 3,
     "top": [
@@ -143,10 +143,10 @@
         "hasContact": false,
         "service": "interior designer, 3D visualisation, drafting/CAD",
         "source": "Facebook group",
-        "postedIn": "Sri Lankan Interior Design; Interior Design Sri Lanka",
-        "timestamp": "2026-11-17T19:52:12.000Z",
+        "postedIn": "Interior Design Sri Lanka",
+        "timestamp": "2026-11-17T19:52:08.000Z",
         "text": "We’re Hiring: Freelance / Project-Based 3D Visualizer / CAD Designer | Idenor Global (Pvt) Ltd Idenor Global (Pvt) Ltd is looking for a talented 3D Visualize...",
-        "postUrl": "https://www.facebook.com/groups/654663095107350/posts/2265069600733350/"
+        "postUrl": "https://www.facebook.com/groups/175162353823750/posts/1873343777338924/"
       }
     ]
   }

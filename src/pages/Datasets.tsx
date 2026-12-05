@@ -134,6 +134,7 @@ interface DatasetSummary {
   xRows: number;
   redditRows?: number;
   linkedinRows?: number;
+  duplicatesRemoved?: number;
   linkedinSriLankaRows?: number;
   blueskyRows?: number;
   datasets: { id: string; license: string; rows: number; missing?: boolean }[];
@@ -150,11 +151,11 @@ async function fetchJson<T>(url: string): Promise<T> {
   return res.json();
 }
 
-// The workflow's cron is "0 2 * * 1": every Monday at 02:00 UTC.
+// The workflow's cron is "30 16 * * 0": every Sunday at 16:30 UTC (10:00 pm Sri Lanka time).
 function nextScheduledRun(now = new Date()) {
-  const next = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), 2, 0, 0));
-  const daysUntilMonday = (8 - next.getUTCDay()) % 7;
-  next.setUTCDate(next.getUTCDate() + daysUntilMonday);
+  const next = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), 16, 30, 0));
+  const daysUntilSunday = (7 - next.getUTCDay()) % 7;
+  next.setUTCDate(next.getUTCDate() + daysUntilSunday);
   if (next <= now) next.setUTCDate(next.getUTCDate() + 7);
   return next;
 }
@@ -281,7 +282,8 @@ const Datasets = () => {
               Every row: {count(data?.globalRows)} global posts, {count(data?.facebookGroupRows)} from the Facebook
               groups, {count(data?.xRows)} from X, {count(data?.redditRows)} from Reddit, {count(data?.linkedinRows)} from LinkedIn and{' '}
               {count(data?.blueskyRows)} earlier Bluesky posts (Bluesky is no longer collected). Author names are kept
-              only for LinkedIn posts, so a lead can be followed up.
+              only for LinkedIn posts, so a lead can be followed up. Duplicate posts (the same text shared in several
+              places or collected twice) are kept once{data?.duplicatesRemoved ? <> ({count(data.duplicatesRemoved)} removed)</> : null}.
             </p>
             <p className="mt-3 text-sm text-neutral-600 flex-1">
               The Excel workbook has an <span className="text-neutral-900">All rows</span> tab, then one tab per
@@ -367,7 +369,7 @@ const Datasets = () => {
           <div className="border border-neutral-200 p-6 sm:p-8 flex flex-col">
             <h2 className="text-xl font-display font-medium">Weekly pipeline</h2>
             <p className="mt-2 text-sm text-neutral-600 flex-1">
-              Runs by itself every Monday and collects the Sri Lankan and EPFS Facebook groups, the X profiles, Reddit and LinkedIn. Run it now
+              Runs by itself every Sunday at 10 pm (Sri Lanka time), removes duplicate posts and collects the Sri Lankan and EPFS Facebook groups, the X profiles, Reddit and LinkedIn. Run it now
               if you don&apos;t want to wait.
             </p>
             <p className="mt-4 flex items-center gap-2 text-sm text-neutral-700">
@@ -392,7 +394,15 @@ const Datasets = () => {
 
         {/* Numbers */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
-          <Stat label="Total rows" value={count(data?.totalRows)} hint={data ? `Built ${formatDateTime(data.builtAt)}` : undefined} />
+          <Stat
+            label="Total rows"
+            value={count(data?.totalRows)}
+            hint={
+              data
+                ? `Built ${formatDateTime(data.builtAt)}${data.duplicatesRemoved ? ` · ${count(data.duplicatesRemoved)} duplicates removed` : ''}`
+                : undefined
+            }
+          />
           <Stat label="Global dataset rows" value={count(data?.globalRows)} />
           <Stat label="Facebook group rows" value={count(data?.facebookGroupRows)} />
           <Stat label="X post rows" value={count(data?.xRows)} />

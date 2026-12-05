@@ -10,7 +10,7 @@ name: Weekly Facebook groups pipeline
 # missing is skipped with a warning instead of failing the run.
 on:
   schedule:
-    - cron: '0 2 * * 1' # every Monday 02:00 UTC (07:30 Sri Lanka time)
+    - cron: '30 16 * * 0' # every Sunday 16:30 UTC (10:00 pm Sri Lanka time)
   workflow_dispatch:
     inputs:
       lookback_days:
