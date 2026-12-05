@@ -18,8 +18,10 @@ const FILES = {
   x: '/data/x_posts.csv',
   reddit: '/data/reddit_posts.csv',
   bluesky: '/data/bluesky_posts.csv',
+  linkedin: '/data/linkedin_posts.csv',
   step1: '/data/step01_all_posts.xlsx',
   step2: '/data/step02_service_requests.xlsx',
+  step2Csv: '/data/step02_service_posts_labelled.csv',
 };
 
 interface ExcelSummary {
@@ -28,11 +30,12 @@ interface ExcelSummary {
     totalRows: number;
     leadRows?: number;
     globalRows: number;
-    runs: { date: string; facebook: number; x: number; reddit: number; bluesky: number; total: number }[];
+    runs: { date: string; facebook: number; x: number; reddit: number; linkedin?: number; bluesky: number; total: number }[];
   };
   step2: {
     rows: number;
     withContact: number;
+    labelledCsv?: { file: string; rows: number; leads: number };
     top: {
       rank: number;
       hasContact: boolean;
@@ -46,7 +49,7 @@ interface ExcelSummary {
   };
 }
 
-type SourceKey = 'facebook' | 'x' | 'reddit' | 'bluesky';
+type SourceKey = 'facebook' | 'x' | 'reddit' | 'linkedin' | 'bluesky';
 
 interface PipelineRun {
   id: string;
@@ -81,7 +84,7 @@ const SOURCE_COLUMNS: { key: SourceKey; label: string }[] = [
   { key: 'facebook', label: 'Facebook' },
   { key: 'x', label: 'X' },
   { key: 'reddit', label: 'Reddit' },
-  { key: 'bluesky', label: 'Bluesky' },
+  { key: 'linkedin', label: 'LinkedIn' },
 ];
 
 const formatDuration = (from: string, to: string) => {
@@ -130,12 +133,14 @@ interface DatasetSummary {
   facebookGroupRows: number;
   xRows: number;
   redditRows?: number;
+  linkedinRows?: number;
+  linkedinSriLankaRows?: number;
   blueskyRows?: number;
   datasets: { id: string; license: string; rows: number; missing?: boolean }[];
   groups: SourceEntry[];
   xProfiles: SourceEntry[];
   subreddits?: SourceEntry[];
-  blueskySearches?: SourceEntry[];
+  linkedinSearches?: SourceEntry[];
   preview: PreviewRow[];
 }
 
@@ -257,7 +262,7 @@ const Datasets = () => {
             className="text-neutral-600 max-w-2xl mx-auto px-4 text-sm sm:text-base"
           >
             A global Facebook text-classification dataset combined with posts collected every week from Sri Lankan
-            and EPFS Facebook groups, X profiles, Reddit communities and Bluesky searches.
+            and EPFS Facebook groups, X profiles, Reddit communities and LinkedIn posts.
           </motion.p>
         </div>
 
@@ -274,8 +279,9 @@ const Datasets = () => {
             <h2 className="mt-2 text-xl font-display font-medium">Download the dataset</h2>
             <p className="mt-2 text-sm text-neutral-600">
               Every row: {count(data?.globalRows)} global posts, {count(data?.facebookGroupRows)} from the Facebook
-              groups, {count(data?.xRows)} from X, {count(data?.redditRows)} from Reddit and {count(data?.blueskyRows)}{' '}
-              from Bluesky. Author names are not included.
+              groups, {count(data?.xRows)} from X, {count(data?.redditRows)} from Reddit, {count(data?.linkedinRows)} from LinkedIn and{' '}
+              {count(data?.blueskyRows)} earlier Bluesky posts (Bluesky is no longer collected). Author names are kept
+              only for LinkedIn posts, so a lead can be followed up.
             </p>
             <p className="mt-3 text-sm text-neutral-600 flex-1">
               The Excel workbook has an <span className="text-neutral-900">All rows</span> tab, then one tab per
@@ -308,8 +314,11 @@ const Datasets = () => {
               <a href={FILES.reddit} download="reddit_posts.csv" className={linkClass}>
                 Reddit only
               </a>
+              <a href={FILES.linkedin} download="linkedin_posts.csv" className={linkClass}>
+                LinkedIn only
+              </a>
               <a href={FILES.bluesky} download="bluesky_posts.csv" className={linkClass}>
-                Bluesky only
+                Bluesky (earlier posts)
               </a>
             </div>
           </div>
@@ -319,7 +328,13 @@ const Datasets = () => {
             <h2 className="mt-2 text-xl font-display font-medium">Architecture &amp; construction requests</h2>
             <p className="mt-2 text-sm text-neutral-600">
               Step 01 filtered down to posts where someone is asking for an architect, contractor, builder, house plan,
-              renovation or a trade such as a mason, carpenter or plumber. Adverts and job posts are left out.
+              renovation or a trade such as a mason, carpenter or plumber. Adverts and job posts are left out;
+              freelance and project-based requests are kept.
+            </p>
+            <p className="mt-3 text-sm text-neutral-600">
+              Sri Lanka comes first. LinkedIn posts from overseas count only for work that can be done online
+              (drafting/CAD and 3D visualisation), and LinkedIn leads include the poster&apos;s name, details and profile
+              link.
             </p>
             <p className="mt-3 text-sm text-neutral-600 flex-1">
               {workbooks
@@ -327,12 +342,20 @@ const Datasets = () => {
                 : 'Requests with a contact number are ranked at the top.'}{' '}
               Matching is keyword based, so check each lead.
             </p>
+            <p className="mt-3 text-sm text-neutral-600">
+              The CSV lists every post that mentions one of these services
+              {workbooks?.step2.labelledCsv && <> ({count(workbooks.step2.labelledCsv.rows)})</>}, with an{' '}
+              <span className="text-neutral-900">is_lead</span> column saying whether it is a request (Yes) or not (No).
+            </p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <Button asChild size="lg">
                 <a href={FILES.step2} download="step02_service_requests.xlsx">
                   <Download /> Download Excel
                 </a>
               </Button>
+              <a href={FILES.step2Csv} download="step02_service_posts_labelled.csv" className={linkClass}>
+                Labelled CSV (lead or not)
+              </a>
               {workbooks && (
                 <span className="text-xs text-neutral-500">Built {formatDateTime(workbooks.builtAt)}</span>
               )}
@@ -344,7 +367,7 @@ const Datasets = () => {
           <div className="border border-neutral-200 p-6 sm:p-8 flex flex-col">
             <h2 className="text-xl font-display font-medium">Weekly pipeline</h2>
             <p className="mt-2 text-sm text-neutral-600 flex-1">
-              Runs by itself every Monday and collects the Sri Lankan and EPFS Facebook groups, the X profiles, Reddit and Bluesky. Run it now
+              Runs by itself every Monday and collects the Sri Lankan and EPFS Facebook groups, the X profiles, Reddit and LinkedIn. Run it now
               if you don&apos;t want to wait.
             </p>
             <p className="mt-4 flex items-center gap-2 text-sm text-neutral-700">
@@ -374,7 +397,11 @@ const Datasets = () => {
           <Stat label="Facebook group rows" value={count(data?.facebookGroupRows)} />
           <Stat label="X post rows" value={count(data?.xRows)} />
           <Stat label="Reddit rows" value={count(data?.redditRows)} />
-          <Stat label="Bluesky rows" value={count(data?.blueskyRows)} />
+          <Stat
+            label="LinkedIn rows"
+            value={count(data?.linkedinRows)}
+            hint={data?.linkedinRows ? `${count(data.linkedinSriLankaRows)} from Sri Lanka` : undefined}
+          />
           <Stat
             label="Last pipeline run"
             value={lastRun ? RUN_RESULT_LABEL[lastRun.result] : history.isLoading ? '—' : 'Not run yet'}
@@ -521,9 +548,9 @@ const Datasets = () => {
             emptyText={<>No subreddits added yet. Add them to <code>data/reddit-sources.json</code>.</>}
           />
           <SourceList
-            title="Bluesky searches collected weekly"
-            entries={data?.blueskySearches}
-            emptyText={<>No searches added yet. Add them to <code>data/bluesky-sources.json</code>.</>}
+            title="LinkedIn searches run weekly"
+            entries={data?.linkedinSearches}
+            emptyText={<>No searches added yet. Add them to <code>data/linkedin-searches.json</code>.</>}
           />
         </div>
 

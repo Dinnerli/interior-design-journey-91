@@ -4,8 +4,9 @@ name: Weekly Facebook groups pipeline
 # data/facebook-groups.json (repository secret BRIGHTDATA_API_KEY) and from the
 # X profiles in data/x-profiles.json (repository secret X_BEARER_TOKEN), plus the
 # subreddits in data/reddit-sources.json (repository secrets REDDIT_CLIENT_ID and
-# REDDIT_CLIENT_SECRET) and the Bluesky searches in data/bluesky-sources.json
-# (optional secrets BLUESKY_HANDLE, BLUESKY_APP_PASSWORD). A source whose secret is
+# REDDIT_CLIENT_SECRET) and LinkedIn posts found by the searches in
+# data/linkedin-searches.json (BRIGHTDATA_API_KEY, plus BRIGHTDATA_SERP_ZONE for the searches).
+# Bluesky is no longer collected; its earlier rows stay in the combined dataset. A source whose secret is
 # missing is skipped with a warning instead of failing the run.
 on:
   schedule:
@@ -58,14 +59,13 @@ jobs:
           LOOKBACK_DAYS: ${{ inputs.lookback_days || '8' }}
           MAX_POSTS_PER_SUBREDDIT: ${{ inputs.max_posts_per_group || '100' }}
         run: node scripts/fetch-reddit-posts.mjs
-      - name: Collect Bluesky posts
+      - name: Collect LinkedIn posts
         if: always()
         env:
-          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
-          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
-          LOOKBACK_DAYS: ${{ inputs.lookback_days || '8' }}
-          MAX_POSTS_PER_SEARCH: ${{ inputs.max_posts_per_group || '100' }}
-        run: node scripts/fetch-bluesky-posts.mjs
+          BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
+          BRIGHTDATA_SERP_ZONE: ${{ secrets.BRIGHTDATA_SERP_ZONE }}
+          MAX_NEW_POSTS: '40'
+        run: node scripts/fetch-linkedin-posts.mjs
       - name: Rebuild combined dataset
         if: always()
         run: node scripts/build-combined.mjs

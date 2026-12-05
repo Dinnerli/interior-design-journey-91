@@ -9,21 +9,26 @@
 //     Step 01 filtered to posts asking for an architectural/construction service
 //     (see scripts/lib/service-requests.mjs), ranked with posts that include a phone number first.
 //
+//   Step 02 CSV - public/data/step02_service_posts_labelled.csv
+//     Every post that mentions an architectural/construction service, labelled is_lead Yes/No by the
+//     same rule, leads first. Not de-duplicated, so a post shared in several groups appears once per group.
+//
 // Also writes public/data/excel-summary.json for the page.
 
 import { readFile, writeFile } from 'node:fs/promises';
-import { parseCsv } from './lib/csv.mjs';
+import { parseCsv, toCsv } from './lib/csv.mjs';
 import { COLUMNS, PATHS } from './lib/schema.mjs';
 import { writeXlsx } from './lib/xlsx.mjs';
-import { classifyServiceRequest } from './lib/service-requests.mjs';
+import { classifyLead, extractPhones, serviceMatches } from './lib/service-requests.mjs';
 
 const OUT = {
   step1: 'public/data/step01_all_posts.xlsx',
   step2: 'public/data/step02_service_requests.xlsx',
+  step2Csv: 'public/data/step02_service_posts_labelled.csv',
   summary: 'public/data/excel-summary.json',
 };
 
-const SOURCE_LABEL = { 'facebook-group': 'Facebook group', x: 'X', reddit: 'Reddit', bluesky: 'Bluesky', global: 'Global dataset' };
+const SOURCE_LABEL = { 'facebook-group': 'Facebook group', x: 'X', reddit: 'Reddit', linkedin: 'LinkedIn', bluesky: 'Bluesky', global: 'Global dataset' };
 const runDateOf = (collectedAt) => {
   const d = new Date(collectedAt);
   return Number.isNaN(d.getTime()) ? '' : new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Colombo' }).format(d);
@@ -46,7 +51,7 @@ const ROW_COLUMNS = [
 const rows = parseCsv(await readFile(PATHS.combinedCsv, 'utf8')).map((r) => ({
   ...r,
   run_date: r.source === 'global' ? '' : runDateOf(r.collected_at),
-  is_lead: classifyServiceRequest(r.text) ? 'Yes' : 'No',
+  is_lead: classifyLead(r.text, r.region) ? 'Yes' : 'No',
 }));
 const leadRows = rows.filter((r) => r.is_lead === 'Yes').length;
 
@@ -65,7 +70,7 @@ const runs = runDates.map((date) => {
   const list = byRun.get(date);
   const count = (source) => list.filter((r) => r.source === source).length;
   const leads = list.filter((r) => r.is_lead === 'Yes').length;
-  return { date, facebook: count('facebook-group'), x: count('x'), reddit: count('reddit'), bluesky: count('bluesky'), total: list.length, leads };
+  return { date, facebook: count('facebook-group'), x: count('x'), reddit: count('reddit'), linkedin: count('linkedin'), bluesky: count('bluesky'), total: list.length, leads };
 });
 
 await writeXlsx(OUT.step1, [
@@ -76,7 +81,8 @@ await writeXlsx(OUT.step1, [
       { header: 'Facebook groups', key: 'facebook', width: 16, type: 'number' },
       { header: 'X', key: 'x', width: 8, type: 'number' },
       { header: 'Reddit', key: 'reddit', width: 10, type: 'number' },
-      { header: 'Bluesky', key: 'bluesky', width: 10, type: 'number' },
+      { header: 'LinkedIn', key: 'linkedin', width: 10, type: 'number' },
+      { header: 'Bluesky (earlier)', key: 'bluesky', width: 10, type: 'number' },
       { header: 'Total rows', key: 'total', width: 12, type: 'number' },
       { header: 'Leads', key: 'leads', width: 10, type: 'number' },
     ],
@@ -96,7 +102,7 @@ await writeXlsx(OUT.step1, [
 const dedupeKey = (text) => text.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 300);
 const leads = new Map();
 for (const r of rows) {
-  const hit = classifyServiceRequest(r.text);
+  const hit = classifyLead(r.text, r.region);
   if (!hit) continue;
   const key = dedupeKey(r.text);
   const where = r.group_name || SOURCE_LABEL[r.source] || r.source;
@@ -111,6 +117,7 @@ for (const r of rows) {
 const ranked = [...leads.values()]
   .sort(
     (a, b) =>
+      Number(b.row.region !== 'overseas') - Number(a.row.region !== 'overseas') ||
       Number(b.hit.phones.length > 0) - Number(a.hit.phones.length > 0) ||
       b.hit.score - a.hit.score ||
       String(b.row.timestamp).localeCompare(String(a.row.timestamp)),
@@ -124,6 +131,10 @@ const ranked = [...leads.values()]
     request_signals: hit.request.join(', '),
     run_date: row.run_date,
     source: SOURCE_LABEL[row.source] ?? row.source,
+    region: row.region,
+    author_name: row.author_name,
+    author_headline: row.author_headline,
+    author_url: row.author_url,
     posted_in: places.join('; '),
     timestamp: row.timestamp,
     text: row.text,
@@ -142,6 +153,10 @@ await writeXlsx(OUT.step2, [
       { header: 'Request signals', key: 'request_signals', width: 24 },
       { header: 'Run date', key: 'run_date', width: 12 },
       { header: 'Source', key: 'source', width: 14 },
+      { header: 'Region', key: 'region', width: 11 },
+      { header: 'Posted by', key: 'author_name', width: 24 },
+      { header: 'Poster details', key: 'author_headline', width: 30 },
+      { header: 'Poster profile', key: 'author_url', width: 40, type: 'link' },
       { header: 'Posted in', key: 'posted_in', width: 32 },
       { header: 'Posted at', key: 'timestamp', width: 22 },
       { header: 'Post text', key: 'text', width: 90 },
@@ -158,12 +173,54 @@ await writeXlsx(OUT.step2, [
       'AND reads like a request (looking for, seeking, need, anyone recommend, quotation, අවශ්‍යයි, හොයනවා ...),',
       'and its request wording outweighs advert or job-post wording (we offer, contact us, for sale, prices, we are hiring ...).',
       'Relevance = 3 x request signals + service terms - 3 x advert signals. Posts scoring under 3 are left out.',
-      'Ranking: posts with a phone number first, then by relevance, then newest first.',
+      'LinkedIn posts carry a region: Sri Lanka, or overseas. Overseas posts are kept only for work that can be done online (drafting/CAD, 3D visualisation).',
+      'Freelance or project-based posts ("looking for a freelance 3D visualizer") count as requests; full-time job adverts do not.',
+      'Ranking: Sri Lanka posts first, then posts with a phone number, then by relevance, then newest first.',
       'The same text shared in several groups is listed once; "Posted in" lists every place it appeared.',
       'Matching is keyword based, so check each lead before acting on it. The word lists are in scripts/lib/service-requests.mjs.',
     ].map((note) => ({ note })),
   },
 ]);
+
+// ---- Step 02 CSV: every service post, labelled lead or not ---------------------------------
+const servicePosts = rows
+  .map((r) => {
+    const services = serviceMatches(r.text);
+    if (!services.length) return null;
+    const hit = classifyLead(r.text, r.region);
+    const phones = extractPhones(r.text);
+    return {
+      is_lead: hit ? 'Yes' : 'No',
+      relevance: hit ? hit.score : '',
+      service: (hit ? hit.service : services).join(', '),
+      request_signals: hit ? hit.request.join(', ') : '',
+      has_contact: phones.length ? 'Yes' : 'No',
+      contact_numbers: phones.join('; '),
+      run_date: r.run_date,
+      source: SOURCE_LABEL[r.source] ?? r.source,
+      region: r.region,
+      author_name: r.author_name,
+      author_headline: r.author_headline,
+      author_url: r.author_url,
+      posted_in: r.group_name,
+      posted_at: r.timestamp,
+      text: r.text,
+      post_url: r.post_url,
+    };
+  })
+  .filter(Boolean)
+  .sort(
+    (a, b) =>
+      Number(b.is_lead === 'Yes') - Number(a.is_lead === 'Yes') ||
+      Number(b.region !== 'overseas') - Number(a.region !== 'overseas') ||
+      Number(b.has_contact === 'Yes') - Number(a.has_contact === 'Yes') ||
+      (Number(b.relevance) || 0) - (Number(a.relevance) || 0) ||
+      String(b.posted_at).localeCompare(String(a.posted_at)),
+  );
+const SERVICE_POST_COLUMNS = ['is_lead', 'relevance', 'service', 'request_signals', 'has_contact', 'contact_numbers', 'run_date', 'source', 'region', 'author_name', 'author_headline', 'author_url', 'posted_in', 'posted_at', 'text', 'post_url'];
+// BOM + CRLF so Excel opens the Sinhala text correctly.
+await writeFile(OUT.step2Csv, '﻿' + toCsv(servicePosts, SERVICE_POST_COLUMNS).replace(/\n/g, '\r\n'));
+const servicePostLeads = servicePosts.filter((r) => r.is_lead === 'Yes').length;
 
 // ---- Summary for the page ------------------------------------------------------------------
 const snippet = (text) => {
@@ -183,6 +240,7 @@ await writeFile(
       step2: {
         file: '/data/step02_service_requests.xlsx',
         rows: ranked.length,
+        labelledCsv: { file: '/data/step02_service_posts_labelled.csv', rows: servicePosts.length, leads: servicePostLeads },
         withContact: ranked.filter((r) => r.has_contact === 'Yes').length,
         // Phone numbers stay in the download only, not on the page.
         top: ranked.slice(0, 5).map((r) => ({
@@ -203,5 +261,5 @@ await writeFile(
 );
 
 console.log(
-  `Step 01: ${rows.length} rows (${leadRows} leads) in ${runDates.length} run tab(s) (${runDates.join(', ')}). Step 02: ${ranked.length} service requests, ${ranked.filter((r) => r.has_contact === 'Yes').length} with a contact number.`,
+  `Step 01: ${rows.length} rows (${leadRows} leads) in ${runDates.length} run tab(s) (${runDates.join(', ')}). Step 02: ${ranked.length} service requests, ${ranked.filter((r) => r.has_contact === 'Yes').length} with a contact number. Step 02 CSV: ${servicePosts.length} service posts, ${servicePostLeads} leads.`,
 );

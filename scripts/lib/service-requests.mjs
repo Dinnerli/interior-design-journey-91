@@ -27,6 +27,8 @@ const SERVICE_TERMS = [
   ['waterproofing', /\bwater\s*proof\w*/i],
   ['aluminium/steel work', /\balumini?um\s+(?:work|fabricat\w*|windows?|doors?)|\bsteel\s+(?:work|fabricat\w*)|\bwelding\b/i],
   ['landscaping', /\blandscap\w*/i],
+  ['3D visualisation', /\b3d\s*(?:visuali[sz]\w*|render\w*|model(?:l?er|l?ing)s?|artists?)\b|\barchitectural\s+visuali[sz]\w*|\brender(?:ing)?\s+artists?\b|\bphotorealistic\s+render\w*/i],
+  ['drafting/CAD', /\bdraft(?:er|ers|sman|smen|sperson|ing)\b|\bautocad\b|\brevit\b|\bcad\s+(?:drawings?|work|technician)\b/i],
   ['ගෘහ නිර්මාණ (architecture)', /ගෘහ\s*නිර්මාණ/],
   ['ඉදිකිරීම් (construction)', /ඉදිකිරීම|ඉදි\s*කිරීම|ඉදිකරන/],
   ['කොන්ත්‍රාත් (contract)', /කොන්ත්‍රාත්|කොන්ට්‍රැක්ට/],
@@ -82,12 +84,21 @@ const OFFER_TERMS = [
   ['contact us', /\b(?:contact|call|whatsapp|inbox|dm|message)\s+(?:us|now|today)\b/i],
   ['order/sale', /\border\s+now\b|\bfor\s+(?:sale|rent)\b|\bbuy\s+now\b|\bbook\s+(?:your|a|now)\b|\bfree\s+consultation\b/i],
   ['price/offer', /\b(?:discount|special\s+offer|best\s+price|packages?\s+(?:start|from))\b|\brs\.?\s*\d/i],
-  ['job post', /\bwe['’]?re\s+hiring\b|\bwe\s+are\s+hiring\b|\bvacanc(?:y|ies)\b|\bjoin\s+(?:our|the)\s+team\b|\bapply\s+(?:now|via|here|before)\b|\bsalary\b/i],
-  ['rhetorical ad question', /\blooking\s+for\s+[^.?!\n]{0,80}\?/i],
+  ['job post', /\bwe['’]?re\s+hiring\b|\bwe\s+are\s+hiring\b|\bvacanc(?:y|ies)\b|\bjoin\s+(?:our|the)\s+(?:\w+\s+)?team\b|\b(?:send|submit)\s+your\s+(?:cv|resume)\b|\binterested\s+candidates\b|\bfull[-\s]time\b|\bapply\s+(?:now|via|here|before)\b|\bsalary\b/i],
+  ['rhetorical ad question', /\blooking\s+for\s+[^.?!\n]{0,80}\?|(?:සොයනවාද|හොයනවාද)/i],
   ['advert (Sinhala)', /අප\s*සතුව|අපි\s*කරනවා|අපෙන්|ඇණවුම්|මිලට|ලබා\s*දෙනවා/],
 ];
 
+// Freelance or project-based work is a client asking for a service, not a job advert.
+const FREELANCE = /\bfreelanc\w*|\bproject[-\s]?(?:basis|based)\b|\boutsourc\w*|\bon\s+a\s+contract\s+basis\b/i;
+
+// Services that can be delivered online, so they are leads even when the post is from overseas.
+export const REMOTE_SERVICES = new Set(['3D visualisation', 'drafting/CAD']);
+
 const matches = (text, terms) => terms.filter(([, re]) => re.test(text)).map(([label]) => label);
+
+/** The architectural/construction services a post mentions, whether or not it asks for one. */
+export const serviceMatches = (text) => matches(String(text ?? '').normalize('NFKC'), SERVICE_TERMS);
 
 // Phone numbers. Text is NFKC-normalised first so styled digits like 𝟎𝟕𝟒 become 074.
 const PHONE_PATTERNS = [
@@ -149,15 +160,30 @@ export function classifyServiceRequest(text) {
   }
   if (!request.size) return null;
 
-  const offer = matches(t, OFFER_TERMS);
+  const freelance = FREELANCE.test(t);
+  const offer = matches(t, OFFER_TERMS).filter((o) => !(freelance && o === 'job post'));
   const score = request.size * 3 + service.length - offer.length * 3 - (advice ? 2 : 0);
-  if (score < 3) return null;
+  // A job advert is not a client asking for a service, however much it mentions one.
+  if (score < 3 || offer.includes('job post')) return null;
   return {
     score,
     service: [...asked, ...service.filter((s) => !asked.has(s))],
     request: [...request],
     offer,
     advice,
+    freelance,
     phones: extractPhones(t),
   };
+}
+
+/**
+ * Lead test used for every row: a service request (above) and, for posts from overseas, only when
+ * the service can be done remotely (drafting/CAD, 3D visualisation). Rows without a region
+ * (Facebook, X, Reddit) are judged on the text alone.
+ */
+export function classifyLead(text, region) {
+  const hit = classifyServiceRequest(text);
+  if (!hit) return null;
+  if (region === 'overseas' && !hit.service.some((s) => REMOTE_SERVICES.has(s))) return null;
+  return hit;
 }

@@ -1,0 +1,21 @@
+{
+  "_comment": "Weekly LinkedIn collection. 'searches' are Google searches limited to public LinkedIn posts; they need a Bright Data SERP API zone (repository secret BRIGHTDATA_SERP_ZONE). 'posts' are LinkedIn post links to collect even without that zone. Sri Lanka comes first for every service; overseas posts only count as leads for remote work (drafting/CAD and 3D visualisation).",
+  "searches": [
+    { "query": "\"looking for\" architect \"Sri Lanka\"", "focus": "sri-lanka", "enabled": true },
+    { "query": "\"looking for\" contractor \"Sri Lanka\" house", "focus": "sri-lanka", "enabled": true },
+    { "query": "\"looking for\" \"interior designer\" Colombo", "focus": "sri-lanka", "enabled": true },
+    { "query": "\"looking for\" \"3D visualizer\" \"Sri Lanka\"", "focus": "sri-lanka", "enabled": true },
+    { "query": "\"need\" architect OR contractor Colombo renovation", "focus": "sri-lanka", "enabled": true },
+    { "query": "\"looking for\" freelance \"3D visualizer\"", "focus": "remote", "enabled": true },
+    { "query": "\"looking for\" freelance \"3D rendering\" architectural", "focus": "remote", "enabled": true },
+    { "query": "\"looking for\" freelance drafter AutoCAD", "focus": "remote", "enabled": true },
+    { "query": "\"looking for\" freelance Revit drafter remote", "focus": "remote", "enabled": true }
+  ],
+  "posts": [
+    "https://www.linkedin.com/posts/capital-line-construction_we-are-hiring-freelance-3d-architectural-activity-7461445455676157952-Qc_i",
+    "https://www.linkedin.com/posts/anchal-jain-45236923a_looking-for-3d-visualizer-as-a-freelancer-activity-7470553762529636354-Y6X2",
+    "https://www.linkedin.com/posts/lpdc-vn_we-are-looking-for-a-freelance-architectural-activity-7511937731938156544-7uW8",
+    "https://www.linkedin.com/posts/deepak-goyal-b897017_freelance-3d-visualizer-required-furniture-activity-7505939112567312386-x8vl",
+    "https://www.linkedin.com/posts/rez-3d-renders-inc-1433a727a_we-are-looking-for-a-freelance-3d-rendering-activity-7419011048101515264-KtWD"
+  ]
+}

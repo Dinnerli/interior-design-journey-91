@@ -18,7 +18,7 @@ const startedAt = process.env.RUN_STARTED_AT || new Date().toISOString();
 const finishedAt = new Date().toISOString();
 const startedMs = Date.parse(startedAt);
 
-const SOURCES = { facebook: PATHS.status, x: PATHS.xStatus, reddit: PATHS.redditStatus, bluesky: PATHS.blueskyStatus };
+const SOURCES = { facebook: PATHS.status, x: PATHS.xStatus, reddit: PATHS.redditStatus, linkedin: PATHS.linkedinStatus };
 const sources = {};
 for (const [name, file] of Object.entries(SOURCES)) {
   const s = await readJson(file, {});

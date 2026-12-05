@@ -1,34 +1,47 @@
 {
-  "builtAt": "2026-11-30T10:51:55.153Z",
+  "builtAt": "2026-12-05T16:15:55.980Z",
   "step1": {
     "file": "/data/step01_all_posts.xlsx",
-    "totalRows": 9273,
+    "totalRows": 9278,
     "globalRows": 5000,
-    "leadRows": 11,
+    "leadRows": 20,
     "runs": [
+      {
+        "date": "2026-12-05",
+        "facebook": 0,
+        "x": 0,
+        "reddit": 0,
+        "linkedin": 5,
+        "bluesky": 0,
+        "total": 5,
+        "leads": 5
+      },
       {
         "date": "2026-11-30",
         "facebook": 404,
         "x": 0,
         "reddit": 0,
+        "linkedin": 0,
         "bluesky": 200,
         "total": 604,
-        "leads": 1
+        "leads": 0
       },
       {
         "date": "2026-11-23",
         "facebook": 354,
         "x": 0,
         "reddit": 0,
+        "linkedin": 0,
         "bluesky": 161,
         "total": 515,
-        "leads": 1
+        "leads": 2
       },
       {
         "date": "2026-11-21",
         "facebook": 706,
         "x": 0,
         "reddit": 0,
+        "linkedin": 0,
         "bluesky": 374,
         "total": 1080,
         "leads": 4
@@ -38,6 +51,7 @@
         "facebook": 361,
         "x": 0,
         "reddit": 0,
+        "linkedin": 0,
         "bluesky": 181,
         "total": 542,
         "leads": 0
@@ -47,15 +61,17 @@
         "facebook": 419,
         "x": 0,
         "reddit": 0,
+        "linkedin": 0,
         "bluesky": 156,
         "total": 575,
-        "leads": 4
+        "leads": 8
       },
       {
         "date": "2026-11-16",
         "facebook": 0,
         "x": 0,
         "reddit": 64,
+        "linkedin": 0,
         "bluesky": 158,
         "total": 222,
         "leads": 0
@@ -65,6 +81,7 @@
         "facebook": 95,
         "x": 0,
         "reddit": 136,
+        "linkedin": 0,
         "bluesky": 504,
         "total": 735,
         "leads": 1
@@ -73,21 +90,16 @@
   },
   "step2": {
     "file": "/data/step02_service_requests.xlsx",
-    "rows": 11,
+    "rows": 18,
+    "labelledCsv": {
+      "file": "/data/step02_service_posts_labelled.csv",
+      "rows": 699,
+      "leads": 20
+    },
     "withContact": 3,
     "top": [
       {
         "rank": 1,
-        "hasContact": true,
-        "service": "construction, roof/ceiling, aluminium/steel work, ඉදිකිරීම් (construction)",
-        "source": "Facebook group",
-        "postedIn": "Sri Lankan Interior Design",
-        "timestamp": "2026-11-30T06:29:37.000Z",
-        "text": "🏗️ STEEL BUILDINGS & STRUCTURES – KIW ENGINEERING Strong Structures. Modern Designs. Lasting Value. 💪 ඔබගේ business එකට, factory එකට, warehouse එකට හෝ home...",
-        "postUrl": "https://www.facebook.com/groups/654663095107350/posts/2278319539408356/"
-      },
-      {
-        "rank": 2,
         "hasContact": true,
         "service": "carpenter",
         "source": "Facebook group",
@@ -97,7 +109,7 @@
         "postUrl": "https://www.facebook.com/groups/175162353823750/posts/1876685553671413/"
       },
       {
-        "rank": 3,
+        "rank": 2,
         "hasContact": true,
         "service": "පේන්ටර් (painter)",
         "source": "Facebook group",
@@ -107,14 +119,24 @@
         "postUrl": "https://www.facebook.com/groups/175162353823750/posts/1873308394009129/"
       },
       {
-        "rank": 4,
+        "rank": 3,
         "hasContact": false,
-        "service": "architect, landscaping",
+        "service": "architect, 3D visualisation, landscaping",
         "source": "Facebook group",
         "postedIn": "Architects in Sri Lanka",
         "timestamp": "2026-11-14T07:38:56.000Z",
         "text": "​🚨 Looking for an Architect for an Eco-Cabana Project in Kegalle! ​🚨 Looking for an Architect for an Eco-Cabana Project in Kegalle! Seeking an experienced ...",
         "postUrl": "https://www.facebook.com/groups/111390542318487/posts/26994260523604791/"
+      },
+      {
+        "rank": 4,
+        "hasContact": false,
+        "service": "interior designer, 3D visualisation, drafting/CAD",
+        "source": "Facebook group",
+        "postedIn": "Sri Lankan Interior Design; Interior Design Sri Lanka",
+        "timestamp": "2026-11-17T19:52:12.000Z",
+        "text": "We’re Hiring: Freelance / Project-Based 3D Visualizer / CAD Designer | Idenor Global (Pvt) Ltd Idenor Global (Pvt) Ltd is looking for a talented 3D Visualize...",
+        "postUrl": "https://www.facebook.com/groups/654663095107350/posts/2265069600733350/"
       },
       {
         "rank": 5,
