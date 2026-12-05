@@ -1,11 +1,27 @@
 {
   "emailed": [],
   "lastRun": {
-    "at": "2026-12-05T19:18:32.540Z",
-    "pipelineRunId": "47557974739",
+    "at": "2026-12-05T19:54:39.914Z",
+    "pipelineRunId": "47561554982",
     "sent": [],
-    "failed": [],
-    "status": "skipped",
-    "message": "GMAIL_USER and GMAIL_APP_PASSWORD are not set, so no emails were sent."
+    "failed": [
+      {
+        "email": "info@idenorglobal.com",
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3b5e2569e3esm8355714a91.7 - gsmtp"
+      },
+      {
+        "email": "capitalline@gmail.com",
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3b5ddc73566sm9719385a91.17 - gsmtp"
+      },
+      {
+        "email": "info@lpdc.com.vn",
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3b6168d3e2fsm2259826a91.2 - gsmtp"
+      },
+      {
+        "email": "jessica@rez3drenders.ca",
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2f1b7967a2bsm28522505ad.68 - gsmtp"
+      }
+    ],
+    "status": "failed"
   }
 }
