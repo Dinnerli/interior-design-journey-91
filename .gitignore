@@ -27,3 +27,6 @@ dist-ssr
 .env
 .env.*
 !.env.example
+
+# WhatsApp outreach log (phone numbers) and message drafts
+.outreach/

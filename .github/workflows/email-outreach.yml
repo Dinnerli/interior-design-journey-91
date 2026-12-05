@@ -1,0 +1,61 @@
+name: Email outreach to new leads
+
+# Runs after every successful "Weekly Facebook groups pipeline" run (so Step 01 and Step 02 are
+# rebuilt), and emails each qualified Step 02 lead whose post includes an email address, from the
+# Design Alchemy Gmail account, with the portfolio attached. Each address is emailed once; the log
+# is data/outreach/email-log.json, which the WhatsApp summary on the PC reads afterwards.
+#
+# Repository secrets: GMAIL_USER (the Gmail address) and GMAIL_APP_PASSWORD (a Google app password).
+# Without them the run is skipped with a warning and nothing is sent.
+on:
+  workflow_run:
+    workflows: ['Weekly Facebook groups pipeline']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview the emails in the log without sending
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-facebook-groups # never at the same time as the pipeline, which commits to the same branch
+  cancel-in-progress: false
+
+jobs:
+  email:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main # the pipeline's data commit, not the commit that started it
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the mail library
+        run: npm install --no-save --no-package-lock nodemailer@6
+      - name: Email new leads
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          PIPELINE_RUN_ID: ${{ github.event.workflow_run.id || github.run_id }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+        run: node scripts/email-outreach.mjs
+      - name: Commit the email log
+        if: always() && inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/outreach
+          git diff --cached --quiet && exit 0
+          git commit -m "outreach: email log"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 10
+          done
+          exit 1
