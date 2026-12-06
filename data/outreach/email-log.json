@@ -1,25 +1,25 @@
 {
   "emailed": [],
   "lastRun": {
-    "at": "2026-12-05T19:54:39.914Z",
-    "pipelineRunId": "47561554982",
+    "at": "2026-12-06T23:02:17.250Z",
+    "pipelineRunId": "47712700283",
     "sent": [],
     "failed": [
       {
         "email": "info@idenorglobal.com",
-        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3b5e2569e3esm8355714a91.7 - gsmtp"
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials af79cd13be357-94a7f5166c5sm780811385a.37 - gsmtp"
       },
       {
         "email": "capitalline@gmail.com",
-        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3b5ddc73566sm9719385a91.17 - gsmtp"
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 6a1803df08f44-921e05618d2sm74792566d6.7 - gsmtp"
       },
       {
         "email": "info@lpdc.com.vn",
-        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3b6168d3e2fsm2259826a91.2 - gsmtp"
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d75a77b69052e-55e3669184csm76585041cf.27 - gsmtp"
       },
       {
         "email": "jessica@rez3drenders.ca",
-        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2f1b7967a2bsm28522505ad.68 - gsmtp"
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d75a77b69052e-55e3662391dsm76868581cf.4 - gsmtp"
       }
     ],
     "status": "failed"
