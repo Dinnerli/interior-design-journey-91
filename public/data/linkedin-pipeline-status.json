@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-05T19:51:52.866Z",
+  "lastRunAt": "2026-12-06T22:58:56.965Z",
   "searchesConfigured": 9,
   "postsListed": 5,
   "status": "success",
-  "message": "2 post(s) older than the age limit were left out.",
-  "postLinksFound": 13,
-  "postsReturned": 6,
-  "newPosts": 6,
-  "totalPosts": 11,
-  "sriLankaPosts": 4
+  "message": "3 post(s) older than the age limit were left out.",
+  "postLinksFound": 9,
+  "postsReturned": 1,
+  "newPosts": 1,
+  "totalPosts": 12,
+  "sriLankaPosts": 5
 }

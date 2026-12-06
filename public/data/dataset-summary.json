@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T19:53:57.585Z",
+  "builtAt": "2026-12-06T23:01:33.066Z",
   "columns": [
     "source",
     "dataset",
@@ -24,23 +24,23 @@
     "author_url",
     "region"
   ],
-  "totalRows": 5572,
+  "totalRows": 5725,
   "globalRows": 1639,
-  "rowsBeforeDedupe": 9718,
-  "duplicatesRemoved": 4146,
+  "rowsBeforeDedupe": 9948,
+  "duplicatesRemoved": 4223,
   "duplicatesBySource": {
-    "groups": 747,
+    "groups": 824,
     "x": 0,
     "reddit": 0,
     "linkedin": 0,
     "bluesky": 38,
     "global": 3361
   },
-  "facebookGroupRows": 2026,
+  "facebookGroupRows": 2178,
   "xRows": 0,
   "redditRows": 200,
-  "linkedinRows": 11,
-  "linkedinSriLankaRows": 4,
+  "linkedinRows": 12,
+  "linkedinSriLankaRows": 5,
   "blueskyRows": 1696,
   "datasets": [
     {
@@ -54,13 +54,13 @@
       "label": "EPFS Community for Free",
       "category": "epfs",
       "enabled": true,
-      "rows": 210
+      "rows": 213
     },
     {
       "label": "EPFS Community Sri Lanka - 100% Free - Public Group",
       "category": "epfs",
       "enabled": true,
-      "rows": 659
+      "rows": 719
     },
     {
       "label": "EPFS Community Sri Lanka (private group - cannot be collected)",
@@ -72,19 +72,19 @@
       "label": "Interior Design Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 367
+      "rows": 410
     },
     {
       "label": "Architects in Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 326
+      "rows": 346
     },
     {
       "label": "Sri Lankan Interior Design",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 464
+      "rows": 490
     }
   ],
   "xProfiles": [],
@@ -107,7 +107,7 @@
       "label": "\"looking for\" architect \"Sri Lanka\"",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 0
+      "rows": 1
     },
     {
       "label": "\"looking for\" contractor \"Sri Lanka\" house",
@@ -167,33 +167,33 @@
   "preview": [
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-05T19:44:20.000Z",
-      "text": "මේ පුද්ගලයා සොයා ගැනීමට සපෝටි ඵකක් දෙන්න. මුදල් වංචාවක් කරලා අතුරුදහ් වෙලා",
+      "timestamp": "2026-12-06T22:04:51.000Z",
+      "text": "🏡 Luxury House For Sale in Pepiliyana\n🏡 Luxury House For Sale in Pepiliyana\n0777322657       \n\n𝐏𝐑𝐈𝐂𝐄 : 55 Million ( Negotiable )\n\n◼️ 𝐏𝐑𝐎𝐏𝐄𝐑𝐓𝐘 ...",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
+      "group_name": "EPFS Community for Free"
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-05T19:02:09.000Z",
-      "text": "URGENT HIRING!\nURGENT HIRING!\nCarpenters \n\nPainters \n\nHelpers \n\nCAN START IMMEDIATELY\n\nVISA ACCOMMODATIONS PROVIDED COMPANY \n\nEmail:alhijaztech@gmail.com\n\nMo...",
+      "timestamp": "2026-12-06T19:00:13.000Z",
+      "text": "German lanka engineering and construction Pvt. https://share.google/xu3ZLw9XTqmwYsDhC",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "Interior Design Sri Lanka"
+      "group_name": "Architects in Sri Lanka"
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-05T18:29:48.000Z",
-      "text": "මිනූ පුතාට ආදරෙන් හැදුන පෑන් කේක් මල් 🍓\n\nමේ idea එක මම මුලින් දැක්කේ @Momlifesrilanka අක්කාගේ පේජ් එකෙන් 🩵\n\nමේ පෑන් කේක් මික්ස් එක ගත්තේ Little Bites Japan...",
+      "timestamp": "2026-12-06T18:52:19.000Z",
+      "text": "🔴 Furnished & Airconditioned Luxury Apartment above 35 Floors Available for Rent at Trizen Residencies, Col 2\n\nStunning Views of the City & the Sea\n\n2 Bedro...",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
+      "group_name": "EPFS Community for Free"
     },
     {
       "source": "reddit",
