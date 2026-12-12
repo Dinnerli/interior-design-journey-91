@@ -1,38 +1,38 @@
 {
-  "lastRunAt": "2026-12-06T22:52:18.394Z",
+  "lastRunAt": "2026-12-12T16:51:47.446Z",
   "groupsConfigured": 5,
   "status": "success",
-  "snapshotId": "sd_mxcfsczi295x2v4fst",
-  "postsReturned": 435,
-  "newPosts": 229,
-  "totalPosts": 3002,
+  "snapshotId": "sd_mxknjugs1fktf5nsbi",
+  "postsReturned": 399,
+  "newPosts": 385,
+  "totalPosts": 3387,
   "recordsWithErrors": 0,
   "firstError": null,
   "perGroup": [
     {
       "label": "EPFS Community for Free",
       "category": "epfs",
-      "postsThisRun": 79
+      "postsThisRun": 50
     },
     {
       "label": "EPFS Community Sri Lanka - 100% Free - Public Group",
       "category": "epfs",
-      "postsThisRun": 81
+      "postsThisRun": 77
     },
     {
       "label": "Interior Design Sri Lanka",
       "category": "sri-lanka",
-      "postsThisRun": 92
+      "postsThisRun": 90
     },
     {
       "label": "Architects in Sri Lanka",
       "category": "sri-lanka",
-      "postsThisRun": 90
+      "postsThisRun": 85
     },
     {
       "label": "Sri Lankan Interior Design",
       "category": "sri-lanka",
-      "postsThisRun": 93
+      "postsThisRun": 97
     }
   ]
 }

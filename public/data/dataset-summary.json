@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-06T23:01:33.066Z",
+  "builtAt": "2026-12-12T16:57:42.441Z",
   "columns": [
     "source",
     "dataset",
@@ -24,19 +24,19 @@
     "author_url",
     "region"
   ],
-  "totalRows": 5725,
+  "totalRows": 6009,
   "globalRows": 1639,
-  "rowsBeforeDedupe": 9948,
-  "duplicatesRemoved": 4223,
+  "rowsBeforeDedupe": 10333,
+  "duplicatesRemoved": 4324,
   "duplicatesBySource": {
-    "groups": 824,
+    "groups": 925,
     "x": 0,
     "reddit": 0,
     "linkedin": 0,
     "bluesky": 38,
     "global": 3361
   },
-  "facebookGroupRows": 2178,
+  "facebookGroupRows": 2462,
   "xRows": 0,
   "redditRows": 200,
   "linkedinRows": 12,
@@ -54,13 +54,13 @@
       "label": "EPFS Community for Free",
       "category": "epfs",
       "enabled": true,
-      "rows": 213
+      "rows": 246
     },
     {
       "label": "EPFS Community Sri Lanka - 100% Free - Public Group",
       "category": "epfs",
       "enabled": true,
-      "rows": 719
+      "rows": 791
     },
     {
       "label": "EPFS Community Sri Lanka (private group - cannot be collected)",
@@ -72,19 +72,19 @@
       "label": "Interior Design Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 410
+      "rows": 469
     },
     {
       "label": "Architects in Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 346
+      "rows": 397
     },
     {
       "label": "Sri Lankan Interior Design",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 490
+      "rows": 559
     }
   ],
   "xProfiles": [],
@@ -167,33 +167,33 @@
   "preview": [
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-06T22:04:51.000Z",
-      "text": "🏡 Luxury House For Sale in Pepiliyana\n🏡 Luxury House For Sale in Pepiliyana\n0777322657       \n\n𝐏𝐑𝐈𝐂𝐄 : 55 Million ( Negotiable )\n\n◼️ 𝐏𝐑𝐎𝐏𝐄𝐑𝐓𝐘 ...",
+      "timestamp": "2026-12-12T16:47:51.000Z",
+      "text": "Looking for an interior designer around Kandy.\nLooking for an interior designer around Kandy.\nWe need interior design services for a reception area, office s...",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "EPFS Community for Free"
+      "group_name": "Sri Lankan Interior Design"
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-06T19:00:13.000Z",
-      "text": "German lanka engineering and construction Pvt. https://share.google/xu3ZLw9XTqmwYsDhC",
+      "timestamp": "2026-12-12T16:32:06.000Z",
+      "text": "මේ විදිය quality වැඩක් නිම් ඉතින් Vision Home Interiors  අපෙන්ම තමයි \n\n😍☎️Contact us  077 500 9633 \n\n#interiordesignerslk  #visionhomeinteriors #HomeDecorLK...",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "Architects in Sri Lanka"
+      "group_name": "Interior Design Sri Lanka"
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-06T18:52:19.000Z",
-      "text": "🔴 Furnished & Airconditioned Luxury Apartment above 35 Floors Available for Rent at Trizen Residencies, Col 2\n\nStunning Views of the City & the Sea\n\n2 Bedro...",
+      "timestamp": "2026-12-12T16:26:34.000Z",
+      "text": "🎄✨ GIVE YOUR HOME A CHRISTMAS MAKEOVER! 🏡❤️\n🎄✨ GIVE YOUR HOME A CHRISTMAS MAKEOVER! 🏡❤️\nMake your dream home more beautiful with our stylish and modern I...",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "EPFS Community for Free"
+      "group_name": "Sri Lankan Interior Design"
     },
     {
       "source": "reddit",

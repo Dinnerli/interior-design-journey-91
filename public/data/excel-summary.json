@@ -1,11 +1,21 @@
 {
-  "builtAt": "2026-12-06T23:01:34.425Z",
+  "builtAt": "2026-12-12T16:57:44.171Z",
   "step1": {
     "file": "/data/step01_all_posts.xlsx",
-    "totalRows": 5725,
+    "totalRows": 6009,
     "globalRows": 1639,
-    "leadRows": 13,
+    "leadRows": 17,
     "runs": [
+      {
+        "date": "2026-12-12",
+        "facebook": 284,
+        "x": 0,
+        "reddit": 0,
+        "linkedin": 0,
+        "bluesky": 0,
+        "total": 284,
+        "leads": 4
+      },
       {
         "date": "2026-12-07",
         "facebook": 151,
@@ -110,16 +120,26 @@
   },
   "step2": {
     "file": "/data/step02_service_requests.xlsx",
-    "rows": 13,
+    "rows": 17,
     "labelledCsv": {
       "file": "/data/step02_service_posts_labelled.csv",
-      "rows": 246,
-      "leads": 13
+      "rows": 281,
+      "leads": 17
     },
-    "withContact": 1,
+    "withContact": 2,
     "top": [
       {
         "rank": 1,
+        "hasContact": true,
+        "service": "interior designer",
+        "source": "Facebook group",
+        "postedIn": "Sri Lankan Interior Design",
+        "timestamp": "2026-12-12T11:46:27.000Z",
+        "text": "Looking for a skilled carpenter or interior designer who can recreate the attached design, including the floating wooden console table and decorative wall ba...",
+        "postUrl": "https://www.facebook.com/groups/654663095107350/posts/2291813828058927/"
+      },
+      {
+        "rank": 2,
         "hasContact": false,
         "service": "architect, 3D visualisation",
         "source": "Facebook group",
@@ -129,7 +149,17 @@
         "postUrl": "https://www.facebook.com/groups/111390542318487/posts/26994260523604791/"
       },
       {
-        "rank": 2,
+        "rank": 3,
+        "hasContact": false,
+        "service": "interior designer",
+        "source": "Facebook group",
+        "postedIn": "Sri Lankan Interior Design",
+        "timestamp": "2026-12-12T16:47:51.000Z",
+        "text": "Looking for an interior designer around Kandy. Looking for an interior designer around Kandy. We need interior design services for a reception area, office s...",
+        "postUrl": "https://www.facebook.com/groups/654663095107350/posts/2292104238029886/"
+      },
+      {
+        "rank": 4,
         "hasContact": false,
         "service": "3D visualisation, drafting/CAD",
         "source": "Facebook group",
@@ -139,7 +169,7 @@
         "postUrl": "https://www.facebook.com/groups/175162353823750/posts/1873343777338924/"
       },
       {
-        "rank": 3,
+        "rank": 5,
         "hasContact": false,
         "service": "3D visualisation, architect",
         "source": "LinkedIn",
@@ -147,26 +177,6 @@
         "timestamp": "2026-05-16T16:00:23.569Z",
         "text": "WE ARE HIRING — FREELANCE 3D ARCHITECTURAL VISUALIZER Company: Capital Line Location: Sri Lanka (Remote-Based) Job Type: Freelance / Project-Based About Us C...",
         "postUrl": "https://www.linkedin.com/posts/capital-line-construction_we-are-hiring-freelance-3d-architectural-activity-7461445455676157952-Qc_i"
-      },
-      {
-        "rank": 4,
-        "hasContact": false,
-        "service": "architect",
-        "source": "Facebook group",
-        "postedIn": "Architects in Sri Lanka",
-        "timestamp": "2026-11-23T04:20:06.000Z",
-        "text": "Hello looking for a architect for a gym interior design for a very budget price Comment below 👇",
-        "postUrl": "https://www.facebook.com/groups/111390542318487/posts/27104397092591133/"
-      },
-      {
-        "rank": 5,
-        "hasContact": false,
-        "service": "interior designer",
-        "source": "Facebook group",
-        "postedIn": "Interior Design Sri Lanka",
-        "timestamp": "2026-11-18T14:01:21.000Z",
-        "text": "Looking for a good And experienced designer to get a office redesigned. Location - Kandy",
-        "postUrl": "https://www.facebook.com/groups/175162353823750/posts/1874041570602478/"
       }
     ]
   }
