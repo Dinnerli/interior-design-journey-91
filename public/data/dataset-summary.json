@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-12T16:57:42.441Z",
+  "builtAt": "2026-12-14T06:54:30.507Z",
   "columns": [
     "source",
     "dataset",
@@ -24,19 +24,19 @@
     "author_url",
     "region"
   ],
-  "totalRows": 6009,
+  "totalRows": 6176,
   "globalRows": 1639,
-  "rowsBeforeDedupe": 10333,
-  "duplicatesRemoved": 4324,
+  "rowsBeforeDedupe": 10614,
+  "duplicatesRemoved": 4438,
   "duplicatesBySource": {
-    "groups": 925,
+    "groups": 1039,
     "x": 0,
     "reddit": 0,
     "linkedin": 0,
     "bluesky": 38,
     "global": 3361
   },
-  "facebookGroupRows": 2462,
+  "facebookGroupRows": 2629,
   "xRows": 0,
   "redditRows": 200,
   "linkedinRows": 12,
@@ -54,13 +54,13 @@
       "label": "EPFS Community for Free",
       "category": "epfs",
       "enabled": true,
-      "rows": 246
+      "rows": 252
     },
     {
       "label": "EPFS Community Sri Lanka - 100% Free - Public Group",
       "category": "epfs",
       "enabled": true,
-      "rows": 791
+      "rows": 837
     },
     {
       "label": "EPFS Community Sri Lanka (private group - cannot be collected)",
@@ -72,19 +72,19 @@
       "label": "Interior Design Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 469
+      "rows": 517
     },
     {
       "label": "Architects in Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 397
+      "rows": 416
     },
     {
       "label": "Sri Lankan Interior Design",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 559
+      "rows": 607
     }
   ],
   "xProfiles": [],
@@ -167,33 +167,33 @@
   "preview": [
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-12T16:47:51.000Z",
-      "text": "Looking for an interior designer around Kandy.\nLooking for an interior designer around Kandy.\nWe need interior design services for a reception area, office s...",
+      "timestamp": "2026-12-14T06:36:47.000Z",
+      "text": "Need 200 black units urgently in Sri Lanka\nNeed 200 black units urgently in Sri Lanka\nHi \n\nDoes anyone have 200 units of this in black to purchase immediatel...",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "Sri Lankan Interior Design"
+      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-12T16:32:06.000Z",
-      "text": "මේ විදිය quality වැඩක් නිම් ඉතින් Vision Home Interiors  අපෙන්ම තමයි \n\n😍☎️Contact us  077 500 9633 \n\n#interiordesignerslk  #visionhomeinteriors #HomeDecorLK...",
+      "timestamp": "2026-12-14T04:10:41.000Z",
+      "text": "Hey everyone! ❤️\n\nMy sister and her friend have started their own clothing brand, COTS! ✨\n\nPlease show them some love by following their Instagram page and s...",
       "category": "",
       "sentiment": "",
       "language": "",
-      "likes": "0",
-      "group_name": "Interior Design Sri Lanka"
+      "likes": "1",
+      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-12T16:26:34.000Z",
-      "text": "🎄✨ GIVE YOUR HOME A CHRISTMAS MAKEOVER! 🏡❤️\n🎄✨ GIVE YOUR HOME A CHRISTMAS MAKEOVER! 🏡❤️\nMake your dream home more beautiful with our stylish and modern I...",
+      "timestamp": "2026-12-14T04:02:17.000Z",
+      "text": "I’m looking for a marketing agency/ solo consultant who can take do a photoshoot for my small business clothing store with a female model . Pls mention some ...",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "Sri Lankan Interior Design"
+      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
     },
     {
       "source": "reddit",
