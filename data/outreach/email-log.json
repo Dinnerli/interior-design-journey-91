@@ -1,25 +1,29 @@
 {
   "emailed": [],
   "lastRun": {
-    "at": "2026-12-14T06:54:59.938Z",
-    "pipelineRunId": "49228791293",
+    "at": "2026-12-20T20:26:38.034Z",
+    "pipelineRunId": "50674477878",
     "sent": [],
     "failed": [
       {
         "email": "info@idenorglobal.com",
-        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5614622812f47-57fe7244c21sm5218996b6e.16 - gsmtp"
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-38a9a394451sm18729633eec.26 - gsmtp"
       },
       {
         "email": "capitalline@gmail.com",
-        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 586e51a60fabf-4ff5b79c5fesm4575736fac.13 - gsmtp"
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-38a9a338004sm22286681eec.15 - gsmtp"
       },
       {
         "email": "info@lpdc.com.vn",
-        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 586e51a60fabf-4ff50423ce4sm4469366fac.0 - gsmtp"
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-38a9a337b35sm19162008eec.12 - gsmtp"
+      },
+      {
+        "email": "info@civexdesignstudio.com",
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-38a9a337c55sm17722675eec.10 - gsmtp"
       },
       {
         "email": "jessica@rez3drenders.ca",
-        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 46e09a7af769-8646fdbeb79sm4858788a34.25 - gsmtp"
+        "error": "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-38a9a394451sm18729669eec.26 - gsmtp"
       }
     ],
     "status": "failed"
