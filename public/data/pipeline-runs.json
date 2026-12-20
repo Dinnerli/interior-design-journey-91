@@ -1,6 +1,38 @@
 {
   "runs": [
     {
+      "id": "50674477878-1",
+      "startedAt": "2026-12-20T20:14:39Z",
+      "finishedAt": "2026-12-20T20:25:55.127Z",
+      "trigger": "scheduled",
+      "result": "success",
+      "newPosts": 431,
+      "totalRows": 6475,
+      "serviceRequests": 20,
+      "serviceRequestsWithContact": 2,
+      "sources": {
+        "facebook": {
+          "status": "success",
+          "newPosts": 425
+        },
+        "x": {
+          "status": "skipped",
+          "newPosts": 0,
+          "message": "No X profiles configured yet."
+        },
+        "reddit": {
+          "status": "skipped",
+          "newPosts": 0,
+          "message": "REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET are not set - Reddit refuses requests without them. Add them as repository secrets to collect Reddit posts."
+        },
+        "linkedin": {
+          "status": "success",
+          "newPosts": 6
+        }
+      },
+      "url": "https://github.com/Dinnerli/interior-design-journey-91/actions/runs/50674477878"
+    },
+    {
       "id": "49228791293-1",
       "startedAt": "2026-12-14T06:39:53Z",
       "finishedAt": "2026-12-14T06:54:32.121Z",
@@ -441,5 +473,5 @@
       "url": "https://github.com/Dinnerli/interior-design-journey-91/actions/runs/43594127649"
     }
   ],
-  "updatedAt": "2026-12-14T06:54:32.121Z"
+  "updatedAt": "2026-12-20T20:25:55.127Z"
 }

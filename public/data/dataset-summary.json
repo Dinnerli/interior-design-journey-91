@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-14T06:54:30.507Z",
+  "builtAt": "2026-12-20T20:25:53.248Z",
   "columns": [
     "source",
     "dataset",
@@ -24,23 +24,23 @@
     "author_url",
     "region"
   ],
-  "totalRows": 6176,
+  "totalRows": 6475,
   "globalRows": 1639,
-  "rowsBeforeDedupe": 10614,
-  "duplicatesRemoved": 4438,
+  "rowsBeforeDedupe": 11045,
+  "duplicatesRemoved": 4570,
   "duplicatesBySource": {
-    "groups": 1039,
+    "groups": 1171,
     "x": 0,
     "reddit": 0,
     "linkedin": 0,
     "bluesky": 38,
     "global": 3361
   },
-  "facebookGroupRows": 2629,
+  "facebookGroupRows": 2922,
   "xRows": 0,
   "redditRows": 200,
-  "linkedinRows": 12,
-  "linkedinSriLankaRows": 5,
+  "linkedinRows": 18,
+  "linkedinSriLankaRows": 7,
   "blueskyRows": 1696,
   "datasets": [
     {
@@ -54,13 +54,13 @@
       "label": "EPFS Community for Free",
       "category": "epfs",
       "enabled": true,
-      "rows": 252
+      "rows": 314
     },
     {
       "label": "EPFS Community Sri Lanka - 100% Free - Public Group",
       "category": "epfs",
       "enabled": true,
-      "rows": 837
+      "rows": 905
     },
     {
       "label": "EPFS Community Sri Lanka (private group - cannot be collected)",
@@ -72,19 +72,19 @@
       "label": "Interior Design Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 517
+      "rows": 577
     },
     {
       "label": "Architects in Sri Lanka",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 416
+      "rows": 462
     },
     {
       "label": "Sri Lankan Interior Design",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 607
+      "rows": 664
     }
   ],
   "xProfiles": [],
@@ -113,13 +113,13 @@
       "label": "\"looking for\" contractor \"Sri Lanka\" house",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 0
+      "rows": 2
     },
     {
       "label": "\"looking for\" \"interior designer\" Colombo",
       "category": "sri-lanka",
       "enabled": true,
-      "rows": 2
+      "rows": 3
     },
     {
       "label": "\"looking for\" \"3D visualizer\" \"Sri Lanka\"",
@@ -143,7 +143,7 @@
       "label": "\"looking for\" freelance \"3D rendering\" architectural",
       "category": "remote",
       "enabled": true,
-      "rows": 2
+      "rows": 4
     },
     {
       "label": "\"looking for\" freelance drafter AutoCAD",
@@ -155,7 +155,7 @@
       "label": "\"looking for\" freelance Revit drafter remote",
       "category": "remote",
       "enabled": true,
-      "rows": 0
+      "rows": 1
     },
     {
       "label": "Listed post links",
@@ -167,8 +167,18 @@
   "preview": [
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-14T06:36:47.000Z",
-      "text": "Need 200 black units urgently in Sri Lanka\nNeed 200 black units urgently in Sri Lanka\nHi \n\nDoes anyone have 200 units of this in black to purchase immediatel...",
+      "timestamp": "2026-12-20T19:07:07.000Z",
+      "text": "🏢 10 BEDROOMS | 8 BATHROOMS – PROPERTY FOR RENT\n📍 COLOMBO 08\n💰 Monthly Rent: LKR 1,100,000/-\n\n✨ PREMIUM 3-UNIT RESIDENTIAL / COMMERCIAL PROPERTY\n\nAn excep...",
+      "category": "",
+      "sentiment": "",
+      "language": "",
+      "likes": "0",
+      "group_name": "EPFS Community for Free"
+    },
+    {
+      "source": "facebook-group",
+      "timestamp": "2026-12-20T18:47:05.000Z",
+      "text": "Handmade Christmas tree bear and deco \nHandmade Christmas tree bear and deco \nMake this Christmas more memorable for your loved ones \n\nSurprise them with the...",
       "category": "",
       "sentiment": "",
       "language": "",
@@ -177,23 +187,13 @@
     },
     {
       "source": "facebook-group",
-      "timestamp": "2026-12-14T04:10:41.000Z",
-      "text": "Hey everyone! ❤️\n\nMy sister and her friend have started their own clothing brand, COTS! ✨\n\nPlease show them some love by following their Instagram page and s...",
-      "category": "",
-      "sentiment": "",
-      "language": "",
-      "likes": "1",
-      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
-    },
-    {
-      "source": "facebook-group",
-      "timestamp": "2026-12-14T04:02:17.000Z",
-      "text": "I’m looking for a marketing agency/ solo consultant who can take do a photoshoot for my small business clothing store with a female model . Pls mention some ...",
+      "timestamp": "2026-12-20T18:14:36.000Z",
+      "text": "Table cloth, throw pillow cases තාමත් පරක්කු  නැහැ\n\n#EleganceByAshi #homeandliving #christmasdecor #womenownedbusiness",
       "category": "",
       "sentiment": "",
       "language": "",
       "likes": "0",
-      "group_name": "EPFS Community Sri Lanka - 100% Free - Public Group"
+      "group_name": "Sri Lankan Interior Design"
     },
     {
       "source": "reddit",
@@ -227,33 +227,33 @@
     },
     {
       "source": "linkedin",
-      "timestamp": "2026-11-17T15:13:44.340Z",
-      "text": "Hiring Alert : 3D Visualiser 🎨✨\n\nA friend of mine is hiring a 3D Visualiser.\nAre you passionate about bringing architectural and interior designs to life th...",
+      "timestamp": "2026-12-02T05:14:25.706Z",
+      "text": "Freelance AutoCAD Designer – Architecture\n\nWork Mode: Remote\nJob Type: Freelance / Part-Time\n\nJob Description:\n\nWe are looking for a skilled Freelance AutoCA...",
+      "category": "Person",
+      "sentiment": "",
+      "language": "",
+      "likes": "200",
+      "group_name": "search: \"looking for\" freelance Revit drafter remote"
+    },
+    {
+      "source": "linkedin",
+      "timestamp": "2026-11-25T06:42:00.031Z",
+      "text": "We're Hiring – Senior Sales Executive!\n\nAre you a driven, results-oriented sales professional looking to take the next step in your career?\n\nFullnest Constru...",
+      "category": "Organization",
+      "sentiment": "",
+      "language": "",
+      "likes": "2",
+      "group_name": "search: \"looking for\" contractor \"Sri Lanka\" house"
+    },
+    {
+      "source": "linkedin",
+      "timestamp": "2026-11-17T15:13:57.791Z",
+      "text": "🚀 Available for Freelance 3D Projects & Collaborations!\n\nHello everyone! 👋\n\nI’m currently looking for new freelance opportunities in 3D Visualization, Arch...",
       "category": "Person",
       "sentiment": "",
       "language": "",
       "likes": "1",
       "group_name": "search: \"looking for\" freelance \"3D rendering\" architectural"
-    },
-    {
-      "source": "linkedin",
-      "timestamp": "2026-11-06T08:23:40.478Z",
-      "text": "Sharing for better reach..",
-      "category": "Person",
-      "sentiment": "",
-      "language": "",
-      "likes": "3",
-      "group_name": "search: \"looking for\" \"interior designer\" Colombo"
-    },
-    {
-      "source": "linkedin",
-      "timestamp": "2026-11-06T06:01:45.804Z",
-      "text": "We're Expanding Our Freelance Interior Designer Network!\nMOOI Interior Studio | Sri Lanka\n\nAre you a creative, talented, and committed interior designer look...",
-      "category": "Organization",
-      "sentiment": "",
-      "language": "",
-      "likes": "3",
-      "group_name": "search: \"looking for\" \"interior designer\" Colombo"
     },
     {
       "source": "global",

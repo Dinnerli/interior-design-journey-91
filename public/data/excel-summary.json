@@ -1,11 +1,21 @@
 {
-  "builtAt": "2026-12-14T06:54:32.022Z",
+  "builtAt": "2026-12-20T20:25:55.015Z",
   "step1": {
     "file": "/data/step01_all_posts.xlsx",
-    "totalRows": 6176,
+    "totalRows": 6475,
     "globalRows": 1639,
-    "leadRows": 17,
+    "leadRows": 20,
     "runs": [
+      {
+        "date": "2026-12-21",
+        "facebook": 293,
+        "x": 0,
+        "reddit": 0,
+        "linkedin": 6,
+        "bluesky": 0,
+        "total": 299,
+        "leads": 3
+      },
       {
         "date": "2026-12-14",
         "facebook": 167,
@@ -130,11 +140,11 @@
   },
   "step2": {
     "file": "/data/step02_service_requests.xlsx",
-    "rows": 17,
+    "rows": 20,
     "labelledCsv": {
       "file": "/data/step02_service_posts_labelled.csv",
-      "rows": 297,
-      "leads": 17
+      "rows": 325,
+      "leads": 20
     },
     "withContact": 2,
     "top": [
